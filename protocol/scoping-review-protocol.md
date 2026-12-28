@@ -2,6 +2,7 @@
 
 **Author:** Sidharth Sreedar, sole author. The idea, question and study plan are his own.
 **Version:** 1.0, 27 December 2026
+**Registered:** 28 December 2026, [osf.io/sahf9](https://osf.io/sahf9)
 **Funding:** none. **Reporting guide:** [PRISMA-ScR](https://doi.org/10.7326/M18-0850).
 
 ## Status: read this first

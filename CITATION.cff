@@ -7,3 +7,7 @@ authors:
     given-names: Sidharth
 date-released: 2026-12-27
 version: 0.1.0
+identifiers:
+  - type: url
+    value: "https://osf.io/sahf9"
+    description: "OSF registration of the scoping review protocol"

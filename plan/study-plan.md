@@ -1,6 +1,6 @@
 # BackBone study plan: vertebral shape and expected muscle
 
-Sidharth Sreedar · written 26 December 2026, updated 27 December 2026 · working plan, not yet registered
+Sidharth Sreedar · written 26 December 2026, updated 27 December 2026 · working plan. The scoping review is [registered on OSF](https://osf.io/sahf9). The studies below are not registered yet
 
 **Question:** does the 3D shape of the lumbar vertebrae predict trunk muscle size beyond age, sex, height, weight and vertebral size?
 

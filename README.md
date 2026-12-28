@@ -65,7 +65,7 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 
 - [x] First-pass literature search, December 2026
 - [x] Models 1 and 2 on a public dataset
-- [ ] Register the scoping review protocol
+- [x] [Scoping review registered on OSF](https://osf.io/sahf9), 28 December 2026
 - [ ] Final search, manual screening and manual checking
 - [ ] Scoping review preprint and journal submission
 - [ ] Access to CT scans from the [New Mexico Decedent Image Database](https://nmdid.unm.edu/)
@@ -79,7 +79,7 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 |---|---|
 | [`plan/`](plan/) | [The idea and where it could go](plan/ideas.md), and the [plan for the three studies](plan/study-plan.md) |
 | [`review/`](review/) | [The 135 studies](review/STUDIES.md), a DOI list for Zotero, and every screening decision |
-| [`protocol/`](protocol/) | Scoping review protocol, exact search strings, OSF form answers |
+| [`protocol/`](protocol/) | Scoping review protocol ([registered on OSF](https://osf.io/sahf9)), exact search strings, OSF form answers |
 | [`analysis/`](analysis/) | Michigan statistics, code and results |
 | [`assets/`](assets/) | The 3D vertebra |
 
