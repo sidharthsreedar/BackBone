@@ -1,6 +1,6 @@
 # BackBone: does vertebral shape predict trunk muscle size? Protocol for a scoping review
 
-**Author:** Sidharth Sreedar
+**Author:** Sidharth Sreedar, sole author. The idea, question and study plan are his own.
 **Version:** 0.1 draft, 27 December 2026. Not yet registered.
 **Funding:** none. **Reporting guide:** [PRISMA-ScR](https://doi.org/10.7326/M18-0850).
 
@@ -58,16 +58,16 @@ PubMed, Scopus, Web of Science Core Collection and Embase. Exact strings are in 
 1. Remove duplicates by DOI, then by title.
 2. The author screens every title and abstract by hand against the table above, with the first-pass decision hidden.
 3. The author reads the full paper of every record that passes.
-4. A second person screens a random 20% of titles and abstracts, and every paper that the author and the first pass disagree on. Agreement is reported as percent agreement and Cohen's kappa. If agreement is under 90%, the criteria are clarified and the second person screens the rest.
-5. If no second person is found, the author rescreens a random 20% at least two weeks later, and the paper reports single screening as a main limitation.
+4. Where the author and the first pass disagree on a record, the author reads the full paper before deciding, and logs the reason.
+5. At least two weeks after finishing, the author rescreens a random 20% of titles and abstracts without seeing the earlier decisions. Percent agreement and Cohen's kappa are reported. If agreement is under 90%, the criteria are clarified and every record is screened again.
 
-JBI guidance asks for at least two reviewers. Single screening misses more studies than double screening, so step 4 is strongly preferred.
+**Main limitation:** one person does all the screening. Single screening misses more studies than double screening, and agreeing with yourself is weaker evidence than two people agreeing. JBI guidance asks for at least two reviewers, so this review does not claim to follow JBI methods in full. The AI first pass is a cross-check, not a second reviewer. The paper will say all of this.
 
 ## Data taken from each study
 
 Reference, group, number of people, age range, scan type, muscles, how size was measured, plan step, main result, key number, adjustment for other factors, whether it was tested in new people, overlap with other studies, and how deeply it was read.
 
-The author checks every first-pass value against the full paper. Conference abstracts, and papers that can't be obtained in full, are marked as such.
+The author checks every first-pass value against the full paper, then checks a random 10% of studies again at least two weeks later. Conference abstracts, and papers that can't be obtained in full, are marked as such.
 
 ## Putting it together
 
@@ -83,7 +83,7 @@ Claude (Anthropic) was used for first-pass searching, screening, extraction, ana
 
 ## Conflicts of interest
 
-No funding. **To confirm before registering:** the author is a research intern in the Stanford group that produced one likely included preprint ([Kaptan 2026](https://doi.org/10.64898/2026.06.19.26356062)), and is not an author of it.
+No funding or financial conflicts. The author did not write any of the studies found in the first pass. The author is a research intern in the Stanford group that produced one likely included preprint ([Kaptan 2026](https://doi.org/10.64898/2026.06.19.26356062)). That group has no role in this project.
 
 ## Changes from this protocol
 

@@ -2,7 +2,7 @@
 
 **Title:** BackBone: does vertebral shape predict trunk muscle size? A scoping review
 
-Answers for the OSF template **Generalized Systematic Review Registration**, in the same order as the form. Fix everything marked in bold brackets first. Attach `scoping-review-protocol.md` and `search-strategies.md` (as PDFs) to the registration.
+Answers for the OSF template **Generalized Systematic Review Registration**, in the same order as the form. Only the end date is left to fill in. Attach `scoping-review-protocol.md` and `search-strategies.md` (as PDFs) to the registration.
 
 **OSF registrations can't be edited after you submit.** Read every answer once before you do.
 
@@ -10,7 +10,7 @@ Answers for the OSF template **Generalized Systematic Review Registration**, in 
 
 **1. Type of review**
 
-Scoping review, reported with PRISMA-ScR and guided by the JBI manual.
+Scoping review with one reviewer, reported with PRISMA-ScR. It draws on JBI guidance but does not meet its requirement for two reviewers.
 
 **2. Review stages**
 
@@ -58,7 +58,7 @@ Ancestry, spine level, scan type, body position, physical activity where reporte
 
 **13. Software**
 
-Spreadsheets for screening and extraction. Python for removing duplicates. Claude (Anthropic) for the first pass. **[FILL IN: any screening tool you use, such as Rayyan]**
+Spreadsheets for screening and extraction. Python for removing duplicates. Claude (Anthropic) for the first pass.
 
 **14. Funding**
 
@@ -66,11 +66,11 @@ None.
 
 **15. Conflicts of interest**
 
-No financial conflicts. **[CONFIRM]** The author is a research intern in the Stanford group that produced one likely included preprint (Kaptan 2026, 10.64898/2026.06.19.26356062).
+No financial conflicts. The author is a research intern in the Stanford group that produced one likely included preprint (Kaptan 2026, 10.64898/2026.06.19.26356062). That group has no role in this project.
 
 **16. Overlapping authorships**
 
-**[CONFIRM]** The author did not write any study in the first-pass table. If one is found, a second person will extract it.
+None. The author did not write any of the 135 studies found in the first pass.
 
 ## Search Strategy
 
@@ -142,11 +142,11 @@ The criteria table in the attached protocol.
 
 **33. Screening reliability**
 
-The author screens everything. A second person screens a random 20% of titles and abstracts, and every disagreement with the first pass. Percent agreement and Cohen's kappa are reported. If no second person is found, the author rescreens a random 20% at least two weeks later.
+One person, the author, screens everything. At least two weeks after finishing, the author rescreens a random 20% of titles and abstracts without seeing the earlier decisions. Percent agreement and Cohen's kappa are reported. This measures consistency, not agreement between two people.
 
 **34. Screening reconciliation procedure**
 
-Discussion. If agreement is under 90%, the criteria are clarified and the second person screens the rest.
+Where the author and the AI first pass disagree, the author reads the full paper before deciding and logs the reason. If agreement on the rescreened 20% is under 90%, the criteria are clarified and every record is screened again.
 
 **35. Sampling and sample size**
 
@@ -154,7 +154,7 @@ All eligible studies are kept. No minimum number.
 
 **36. Screening procedure justification**
 
-Two people screening is preferred, because single screening misses more studies. This is an unfunded single-author project, so a checked sample is the planned compromise.
+This is an unfunded single-author project, so one person screens. Single screening misses more studies than double screening. The rescreened sample and the cross-check against the first pass reduce that risk but do not remove it. It will be reported as a main limitation.
 
 **37. Data management and sharing**
 
@@ -184,11 +184,11 @@ None.
 
 **43. Extraction reliability**
 
-One person checks all values. The second person checks a random 10% of included studies.
+The author checks all values, then checks a random 10% of included studies again at least two weeks later.
 
 **44. Extraction reconciliation procedure**
 
-Return to the paper and discuss.
+Return to the paper. The value printed there is used, and the change is logged.
 
 **45. Extraction procedure justification**
 
