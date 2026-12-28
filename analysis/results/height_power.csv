@@ -1,0 +1,5 @@
+group,model,height_power,low,high
+Women,height alone,1.14,0.96,1.31
+Women,"height, with weight in the model",0.48,0.32,0.63
+Men,height alone,1.05,0.84,1.26
+Men,"height, with weight in the model",0.07,-0.13,0.28

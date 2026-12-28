@@ -1,0 +1,5 @@
+group,n,measured_minus_predicted_cm2,low,high
+Caucasian,1700,-0.3,-1.0,0.5
+African American,227,5.2,2.8,7.6
+Other,45,-5.4,-10.1,-0.6
+Asian,24,-9.3,-15.7,-2.9

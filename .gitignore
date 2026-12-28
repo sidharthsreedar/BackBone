@@ -1,0 +1,15 @@
+# Never commit scans, raw data or paper PDFs
+data/
+*.dcm
+*.nii
+*.nii.gz
+*.nrrd
+*.zip
+*.pdf
+derstine_sma_reference_2024.csv
+nmdid*
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.DS_Store

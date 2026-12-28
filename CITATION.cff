@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "BackBone: does vertebral shape predict trunk muscle size?"
+type: software
+authors:
+  - family-names: Sreedar
+    given-names: Sidharth
+date-released: 2026-12-27
+version: 0.1.0

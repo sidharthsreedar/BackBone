@@ -1,0 +1,104 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/l3-spin-dark.gif">
+  <img src="assets/l3-spin-light.gif" alt="A third lumbar vertebra turning slowly" width="440">
+</picture>
+
+# BackBone
+
+**Does the 3D shape of your vertebrae predict how much trunk muscle you should have?**
+
+[The idea](plan/ideas.md) · [Study plan](plan/study-plan.md) · [135 studies](review/STUDIES.md) · [Michigan statistics](analysis/README.md) · [Review protocol](protocol/scoping-review-protocol.md) · [Turn the bone yourself](assets/L3.stl)
+
+</div>
+
+---
+
+A scan can show how much muscle someone has. It can't show how much they *should* have. Age, sex, height and weight give part of the answer, and two people who match on all four can still carry very different amounts of muscle.
+
+BackBone asks whether a person's own lumbar vertebrae can fill in part of that gap.
+
+An independent, unfunded project by Sidharth Sreedar. **Early stage: nothing here has been peer reviewed.**
+
+## The question, one step at a time
+
+Each model adds one thing to the last, and is tested on people it has not seen.
+
+| Model | Adds | What is known so far |
+|---|---|---|
+| 1 | Age, sex | Sex matters a lot. Age matters little before about 60 |
+| 2 | Height, weight | Weight does most of the work. Much less is explained within one sex |
+| 3 | Vertebral size, spine length | Little sign that it adds anything beyond body size |
+| 4 | Lumbar curve, vertebral position | Studies disagree |
+| **5** | **3D vertebral shape** | **No study found** |
+
+If shape adds nothing, that is a result too, and it will be reported.
+
+## First result
+
+How much of the difference in L3 trunk muscle area is explained, in 2,171 healthy kidney donor candidates aged 20-60:
+
+| Model | Everyone | Women | Men |
+|---|---|---|---|
+| 1: age, sex | 73% | 5% | 1% |
+| 2: height, weight added | 82% | 40% | 38% |
+
+<img src="analysis/results/models_1_2.png" alt="Muscle area explained by each model, for everyone, women and men" width="620">
+
+**The 82% is mostly the difference between men and women.** Within one sex, about 60% is still unexplained. That is the room vertebral shape has to work with. Height² and height × mass did no better than plain height and weight.
+
+This is all trunk muscle on one slice, not back muscle volume, and the dataset has no bone measurements. [All the statistics are here](analysis/README.md).
+
+## The literature so far
+
+135 studies from PubMed, Scopus, Web of Science and Embase, [grouped by the model they speak to](review/STUDIES.md). The closest to this idea:
+
+| Study | What they did | What they left open |
+|---|---|---|
+| [Ashjaee 2026](https://doi.org/10.1007/s00586-026-09878-1) | Predicted trunk muscle force and path from the center point of each vertebra | Shape was not an input |
+| [Riem 2026](https://doi.org/10.1152/japplphysiol.00772.2025) | Bone volume beat height × mass for most of 70 muscles | Back muscles were paired with the ribs, not the vertebrae. No shape |
+| [Xu 2016](https://doi.org/10.3233/BMR-160661) | The side with the more front-facing facet joint had 10% smaller multifidus | One angle, in back pain patients |
+| [Sella-Tunis 2018](https://doi.org/10.1038/s41598-018-24293-3) | Bone shape tracked muscle size after removing bone size | In the jaw |
+
+## Roadmap
+
+- [x] First-pass literature search, December 2026
+- [x] Models 1 and 2 on a public dataset
+- [ ] Register the scoping review protocol
+- [ ] Final search, manual screening and manual checking
+- [ ] Scoping review preprint and journal submission
+- [ ] Access to CT scans from the [New Mexico Decedent Image Database](https://nmdid.unm.edu/)
+- [ ] **Study 1:** test Models 1 to 5 in about 400 adults
+- [ ] **Study 2:** does it hold across age, sex, ancestry and body size?
+- [ ] **Study 3:** how much can an ordinary X-ray recover?
+
+## What is in here
+
+| Folder | Contents |
+|---|---|
+| [`plan/`](plan/) | [The idea and where it could go](plan/ideas.md), and the [plan for the three studies](plan/study-plan.md) |
+| [`review/`](review/) | [The 135 studies](review/STUDIES.md), a DOI list for Zotero, and every screening decision |
+| [`protocol/`](protocol/) | Scoping review protocol, exact search strings, OSF form answers |
+| [`analysis/`](analysis/) | Michigan statistics, code and results |
+| [`assets/`](assets/) | The 3D vertebra |
+
+## Run the analysis
+
+1. Download `derstine_sma_reference_2024.csv` from the [Michigan dataset page](https://doi.org/10.7302/ccds-9q38).
+2. Run:
+
+```bash
+pip install -r requirements.txt
+python analysis/models_1_2.py path/to/derstine_sma_reference_2024.csv
+python analysis/michigan_statistics.py path/to/derstine_sma_reference_2024.csv
+```
+
+## Data and AI use
+
+- **No scans or personal data are stored here.** The Michigan data belong to their authors ([Derstine 2024](https://doi.org/10.1038/s41598-024-71613-x)) and are licensed CC BY-NC 4.0. New Mexico scans will never be uploaded, because its data use agreement does not allow sharing them.
+- **AI use.** Claude (Anthropic) did the first-pass searching, screening and extraction, and helped write the code and text. The first-pass literature work has not yet been fully checked by a person.
+
+## License
+
+Code is under the [MIT License](LICENSE). Text and review tables are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Results in `analysis/results/` come from CC BY-NC 4.0 data, so use them for non-commercial purposes only. The vertebra in `assets/` is from [BodyParts3D](https://doi.org/10.1093/nar/gkn613), © The Database Center for Life Science, licensed under [CC Attribution-Share Alike 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/).
