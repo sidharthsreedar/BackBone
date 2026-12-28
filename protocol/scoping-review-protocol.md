@@ -92,4 +92,5 @@ Any change after registration will be dated and explained here and in the paper.
 
 | Date | Change | Reason |
 |---|---|---|
-| | | |
+| 28 December 2026 | Wrote the [final search strategies](final-search-strategies.md). Added search E (lumbar curve). Wrote versions of B, C and D for the databases where they had not been run. | Closes the three gaps listed in the registered search strategies. |
+| 28 December 2026 | Added two searches that were not in the registered plan: F (trunk muscle in population studies) and G (vertebral size and any muscle). | In a PubMed test, searches A to D missed 16 of 113 known studies. With E, F and G, 6 are missed. |
