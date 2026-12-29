@@ -69,6 +69,7 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 
 **Scoping review**
 
+- [x] Trial search on [the parts of the vertebra](plan/vertebral-parts.md) in four databases, 29 December 2026. No study found measured every part against each trunk muscle
 - [ ] Librarian check of the [final search strings](protocol/final-search-strategies.md) (sent 28 December 2026)
 - [ ] Final search, manual screening and manual checking
 - [ ] Scoping review preprint and journal submission
@@ -79,7 +80,7 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 - [x] Account approved for the [New Mexico Decedent Image Database](https://nmdid.unm.edu/)
 - [ ] Measure vertebrae and trunk muscles in 100 healthy volunteers (running)
 - [ ] Check every outline, then post the measurements
-- [ ] Second pass: split each vertebra into seven parts and [measure every part](plan/study-plan.md#study-1-pilot-in-3d) against each trunk muscle
+- [ ] Second pass: split each vertebra into [seven parts](plan/vertebral-parts.md) and compare every part with each trunk muscle
 - [ ] First look: does vertebral shape add anything in these 100? This is exploratory, not the final test.
 - [ ] Register Study 1 on OSF, with the model and the test fixed in advance
 - [ ] **Study 1:** test the fixed model in about 400 new adults
@@ -90,8 +91,8 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 
 | Folder | Contents |
 |---|---|
-| [`plan/`](plan/) | [The idea and where it could go](plan/ideas.md), and the [plan for the three studies](plan/study-plan.md) |
-| [`review/`](review/) | [The 135 studies](review/STUDIES.md), a DOI list for Zotero, and every screening decision |
+| [`plan/`](plan/) | [The idea and where it could go](plan/ideas.md), the [plan for the three studies](plan/study-plan.md), and [the parts of the vertebra](plan/vertebral-parts.md) |
+| [`review/`](review/) | [The 135 studies](review/STUDIES.md), [search flowcharts](review/search-flowcharts.md), a DOI list for Zotero, and every screening decision |
 | [`protocol/`](protocol/) | Scoping review protocol ([registered on OSF](https://osf.io/sahf9)), first-pass and [final](protocol/final-search-strategies.md) search strings, OSF form answers |
 | [`analysis/`](analysis/) | Michigan statistics, code and results |
 | [pilot/](pilot/) | Colab notebook that measures vertebrae and trunk muscles from public CT scans |

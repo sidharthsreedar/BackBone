@@ -10,6 +10,8 @@
 | `screening_main.csv` | 997 | Decisions for the main search |
 | `screening_xray.csv` | 466 | Decisions for the X-ray to 3D search |
 | `screening_extra.csv` | 566 | Decisions for the two extra PubMed searches |
+| `screening_parts.csv` | 453 | Decisions for the trial search on the parts of the vertebra |
+| [`search-flowcharts.md`](search-flowcharts.md) | | A flowchart of the records for each question |
 
 ## Where the 135 came from
 
