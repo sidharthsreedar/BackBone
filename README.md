@@ -66,10 +66,22 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 - [x] First-pass literature search, December 2026
 - [x] Models 1 and 2 on a public dataset
 - [x] [Scoping review registered on OSF](https://osf.io/sahf9), 28 December 2026
+
+**Scoping review**
+
+- [ ] Librarian check of the [final search strings](protocol/final-search-strategies.md) (sent 28 December 2026)
 - [ ] Final search, manual screening and manual checking
 - [ ] Scoping review preprint and journal submission
-- [ ] Access to CT scans from the [New Mexico Decedent Image Database](https://nmdid.unm.edu/)
-- [ ] **Study 1:** test Models 1 to 5 in about 400 adults
+
+**Pilot and studies**
+
+- [x] [Pilot notebook](pilot/) works on a first person, 29 December 2026
+- [x] Account approved for the [New Mexico Decedent Image Database](https://nmdid.unm.edu/)
+- [ ] Measure vertebrae and trunk muscles in 100 healthy volunteers (running)
+- [ ] Check every outline, then post the measurements
+- [ ] First look: does vertebral shape add anything in these 100? This is exploratory, not the final test.
+- [ ] Register Study 1 on OSF, with the model and the test fixed in advance
+- [ ] **Study 1:** test the fixed model in about 400 new adults
 - [ ] **Study 2:** does it hold across age, sex, ancestry and body size?
 - [ ] **Study 3:** how much can an ordinary X-ray recover?
 

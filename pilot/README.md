@@ -4,7 +4,7 @@
 
 `backbone_pilot.ipynb` measures L1 to L5 and four trunk muscles (multifidus, erector spinae, psoas, quadratus lumborum) from public CT scans. It reads one scan at a time from the web and deletes it after measuring, so it needs very little storage.
 
-**Purpose:** check that the outlines and measurements work. It does not test whether vertebral shape predicts muscle size. That study will be registered first.
+**Purpose:** check that the outlines and measurements work. After that, these 100 people get a first, exploratory look at whether vertebral shape adds anything. The real test is Study 1, which will be registered first and use new people.
 
 ## Scans
 
