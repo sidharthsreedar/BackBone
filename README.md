@@ -71,7 +71,10 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 
 - [x] Trial search on [the parts of the vertebra](plan/vertebral-parts.md) in four databases, 29 December 2026. No study found measured every part against each trunk muscle
 - [ ] Librarian check of the [final search strings](protocol/final-search-strategies.md) (A to G sent 28 December 2026, H sent 29 December 2026)
-- [ ] Final search, manual screening and manual checking
+- [x] First draft of the introduction and methods, 29 December 2026 ([checklists](manuscript/checklists.md))
+- [ ] Final search in all four databases on one day
+- [ ] Screening by Claude in two passes, then checked by hand ([how](protocol/scoping-review-protocol.md#changes-from-this-protocol))
+- [ ] Every extracted number checked by hand against its paper
 - [ ] Scoping review preprint and journal submission
 
 **Pilot and studies**
@@ -94,6 +97,7 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 | [`plan/`](plan/) | [The idea and where it could go](plan/ideas.md), the [plan for the three studies](plan/study-plan.md), and [the parts of the vertebra](plan/vertebral-parts.md) |
 | [`review/`](review/) | [The 135 studies](review/STUDIES.md), [search flowcharts](review/search-flowcharts.md), a DOI list for Zotero, and every screening decision |
 | [`protocol/`](protocol/) | Scoping review protocol ([registered on OSF](https://osf.io/sahf9)), first-pass and [final](protocol/final-search-strategies.md) search strings, OSF form answers |
+| [`manuscript/`](manuscript/) | Reporting checklist and journal rules for the scoping review |
 | [`analysis/`](analysis/) | Michigan statistics, code and results |
 | [pilot/](pilot/) | Colab notebook that measures vertebrae and trunk muscles from public CT scans |
 | [`assets/`](assets/) | The 3D vertebra |

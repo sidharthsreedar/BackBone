@@ -56,6 +56,8 @@ PubMed, Scopus, Web of Science Core Collection and Embase. Exact strings are in 
 
 ## Screening
 
+*Steps 2 and 5 changed on 29 December 2026. See [Changes from this protocol](#changes-from-this-protocol).*
+
 1. Remove duplicates by DOI, then by title.
 2. The author screens every title and abstract by hand against the table above, with the first-pass decision hidden.
 3. The author reads the full paper of every record that passes.
@@ -95,3 +97,4 @@ Any change after registration will be dated and explained here and in the paper.
 | 28 December 2026 | Wrote the [final search strategies](final-search-strategies.md). Added search E (lumbar curve). Wrote versions of B, C and D for the databases where they had not been run. | Closes the three gaps listed in the registered search strategies. |
 | 28 December 2026 | Added two searches that were not in the registered plan: F (trunk muscle in population studies) and G (vertebral size and any muscle). | In a PubMed test, searches A to D missed 16 of 113 known studies. With E, F and G, 6 are missed. |
 | 29 December 2026 | Added search H (vertebral parts, muscle attachments and muscle size). | [Study 1](../plan/study-plan.md) will now measure each part of the vertebra, so the review needs to find studies that did this. In a PubMed test it added 153 records. |
+| 29 December 2026 | Changed the title and abstract screening (steps 2 and 5 under Screening). Claude (Anthropic) will screen every record in two separate passes, the second without seeing the first. A record is excluded only if both passes exclude it. The author checks every record that is kept or marked unsure, plus a random 300 of the excluded ones. If any of the 300 was wrongly excluded, the criteria are clarified, all excluded records are screened again, and a new random 300 is checked. This replaces the author screening every record by hand and rescreening 20% later. The author still reads the full papers, makes every final decision and checks every extracted value. | One person cannot screen every record by hand in the time available. If none of the 300 is wrong, the share of wrongly excluded records is unlikely to be above about 1%. The author remains responsible, and the paper will report the tool, version, dates and check results, as the [Cochrane, Campbell, JBI and CEE statement](https://doi.org/10.1186/s13750-025-00374-5) asks. Decided before the final search was run. |
