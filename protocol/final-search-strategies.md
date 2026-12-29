@@ -13,7 +13,7 @@ In healthy adults, how much of trunk muscle size is explained by age, sex, heigh
 
 1. Are any important words missing, above all for lumbar curve (search E) and vertebral shape (A and D)?
 2. The strings use title and abstract words only. Should I add subject headings (MeSH in PubMed, Emtree in Embase)?
-3. Do the Scopus, Web of Science and Embase versions look right? Outside PubMed, only A (all three) and B (Scopus) have been run.
+3. Do the Scopus, Web of Science and Embase versions look right? Outside PubMed, only A (all three), B (Scopus) and H (all three) have been run.
 4. Searches C and E are limited to healthy or general groups. Is that filter too strict?
 5. Is there another database worth adding?
 6. Search H: are any words missing for the parts of the vertebra or for muscle attachments? Is it too broad?
@@ -242,6 +242,8 @@ TS=("vertebral body area" OR "vertebral area" OR "vertebral body size" OR "verte
 Added 29 December 2026. It looks for studies that compare the size or angle of any part of the vertebra (spinous, transverse and articular processes, lamina, pedicle, facet joints) or a muscle attachment site with trunk muscle size.
 
 **PubMed test, 29 December 2026:** 239 records, 153 of them not found by A to G. It catches seven of the eight closest studies on this question. The eighth, Stokes 2005, does not name the bone parts in its abstract, and search A catches it. The words were chosen after reading those eight studies, so the test flatters the search.
+
+**Trial run in all four databases, 29 December 2026:** PubMed 239, Scopus 257, Web of Science 296, Embase 371. That is 453 records with duplicates removed. The records new to this project were screened by title, and the closest by abstract, with Claude (Anthropic). None measured every part of the lumbar vertebrae against each trunk muscle. This was a first check. All eight searches will be run again on one day for the review.
 
 ### PubMed
 
