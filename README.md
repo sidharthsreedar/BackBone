@@ -70,7 +70,7 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 **Scoping review**
 
 - [x] Trial search on [the parts of the vertebra](plan/vertebral-parts.md) in four databases, 29 December 2026. No study found measured every part against each trunk muscle
-- [ ] Librarian check of the [final search strings](protocol/final-search-strategies.md) (sent 28 December 2026)
+- [ ] Librarian check of the [final search strings](protocol/final-search-strategies.md) (A to G sent 28 December 2026, H sent 29 December 2026)
 - [ ] Final search, manual screening and manual checking
 - [ ] Scoping review preprint and journal submission
 
