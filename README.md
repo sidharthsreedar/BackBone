@@ -79,6 +79,7 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 - [x] Account approved for the [New Mexico Decedent Image Database](https://nmdid.unm.edu/)
 - [ ] Measure vertebrae and trunk muscles in 100 healthy volunteers (running)
 - [ ] Check every outline, then post the measurements
+- [ ] Second pass: split each vertebra into seven parts and [measure every part](plan/study-plan.md#study-1-pilot-in-3d) against each trunk muscle
 - [ ] First look: does vertebral shape add anything in these 100? This is exploratory, not the final test.
 - [ ] Register Study 1 on OSF, with the model and the test fixed in advance
 - [ ] **Study 1:** test the fixed model in about 400 new adults

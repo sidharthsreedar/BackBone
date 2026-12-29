@@ -1,6 +1,6 @@
 # BackBone study plan: vertebral shape and expected muscle
 
-Sidharth Sreedar · written 26 December 2026, updated 27 December 2026 · working plan. The scoping review is [registered on OSF](https://osf.io/sahf9). The studies below are not registered yet
+Sidharth Sreedar · written 26 December 2026, updated 29 December 2026 · working plan. The scoping review is [registered on OSF](https://osf.io/sahf9). The studies below are not registered yet
 
 **Question:** does the 3D shape of the lumbar vertebrae predict trunk muscle size beyond age, sex, height, weight and vertebral size?
 
@@ -9,6 +9,8 @@ Sidharth Sreedar · written 26 December 2026, updated 27 December 2026 · workin
 **What is known:** searches of PubMed, Europe PMC, Scopus, Web of Science and Embase found no study that tests this. The closest, [Ashjaee 2026](https://doi.org/10.1007/s00586-026-09878-1) (1), used the center point of each vertebra, not its shape. Vertebral size on its own has been a weak or inconsistent predictor (7-9), so shape has to add something size does not. In the jaw, shape did track muscle after size was removed (4).
 
 **Single angles have been tested.** A few studies compared one simple angle of the vertebra with muscle area, mostly in patients, and they disagree. In 31 healthy men, facet joint angle was weakly linked with erector spinae at L4/L5 (r 0.40) but not in three other tests ([Sugawara 2016](https://doi.org/10.4184/asj.2016.10.5.886)). In 95 back pain patients, the side of the spine with the more front-facing facet joint had 10% smaller multifidus, 6% larger erector spinae and 5% larger psoas than the other side of the same person ([Xu 2016](https://doi.org/10.3233/BMR-160661)). In 122 surgery patients, a larger L5 lamina angle went with smaller multifidus after adjusting for age (r -0.25 to -0.28), but the L4 angle did not ([Yu 2021](https://doi.org/10.1177/23094990211012846)). Only the side-to-side study rules out body size. So the new part of this study is full 3D shape, in healthy adults, on top of body size.
+
+**One or two parts have been tested, never all of them.** Targeted PubMed and web searches on 29 December 2026 looked for studies that compared the parts of the vertebra with muscle size. The closest is [Stokes 2005](https://doi.org/10.1016/j.math.2004.08.013): spinous process length and lamina width against multifidus area, at L4 and L5, by ultrasound (r 0.36-0.60 within each sex). The authors judged the links too weak to predict one person’s muscle, and did not test them on top of body size in one model. The same issue of that journal has a neck version, where spinous process length was used to predict deep neck muscle area in men ([Rankin 2005](https://doi.org/10.1016/j.math.2004.08.004), abstract only). In spinal stenosis patients, overgrown facet joints went with a smaller deep multifidus ([Chua 2022](https://doi.org/10.1002/ca.23923), abstract only). No study found measured every part of L1-L5 against each trunk muscle. This was a targeted check, not the full search. The scoping review search will confirm or correct it.
 
 ## The three studies
 
@@ -25,6 +27,26 @@ Sidharth Sreedar · written 26 December 2026, updated 27 December 2026 · workin
 **Shape:** outline L1-L5 in 3D, line the bones up, remove size, and reduce each spine to about ten shape scores. Run it once with the vertebral bodies only and once with the processes included, because the back muscles attach there. In 120 healthy adults, spinous process length and lamina width tracked multifidus area within each sex (r 0.36-0.60) when height and weight mostly did not ([Stokes 2005](https://doi.org/10.1016/j.math.2004.08.013)). Bone and muscle were measured by the same ultrasound method there, so here outline them separately.
 
 **Simple comparison:** also measure the L4/L5 facet joint angle and the L5 lamina angle, and test them on their own. If the ten shape scores do no better than those two angles, 3D shape is not worth the extra work.
+
+**Part by part (added 29 December 2026, before any part was measured):** whole-shape scores say *how much* shape matters. This says *where*.
+
+- **Parts:** vertebral body, pedicles, lamina, spinous process, transverse processes, superior articular processes and inferior articular processes, at each level from L1 to L5. Left and right are averaged. Side-to-side differences are not part of this project.
+- **Measures:** volume of every part (main measure). Also spinous process length, transverse process length and lamina width.
+- **Muscles:** multifidus, erector spinae, psoas and quadratus lumborum.
+- **Main pairs, chosen in advance from where the muscles attach and from Stokes 2005.** Each uses the part’s volume summed over L1-L5:
+
+| Muscle | Parts |
+| --- | --- |
+| Multifidus | Spinous process, lamina, superior articular process |
+| Erector spinae | Spinous process, transverse process |
+| Psoas | Vertebral body, transverse process |
+| Quadratus lumborum | Transverse process |
+
+- **Test:** does the part add anything after age, sex, height, weight, total vertebral volume and L1-L5 length? Correct the eight main pairs for multiple testing (Holm).
+- **Everything else is exploratory.** Seven parts, five levels and four muscles make 140 volume comparisons, so about 7 would pass p < 0.05 by chance alone. Report all 140 with confidence intervals, whatever they show.
+- **Tool:** [Spine_Subregions](https://github.com/MICN-Lab/Spine_Subregions) ([Da Mutten 2026](https://doi.org/10.1007/s10278-026-02169-7)), which splits the thoracic and lumbar vertebrae into these seven parts on CT. It labels parts but not levels, so combine it with the TotalSegmentator L1-L5 outlines. Its license covers academic, non-commercial use. Check it by eye on a few people before using it on everyone.
+- **Order:** first in the 100 healthy volunteers as an exploratory look, in a second pass after the current run ends. Then fix the method, register it with Study 1, and test it in the 400 new adults.
+- **Limits:** the volunteers’ scans have 2 mm slices, which is coarse for the articular processes and lamina. A bigger attachment site may not mean a bigger muscle: in exercised sheep, attachment sites did not reflect muscle size (50).
 
 **Models, each added to the last and tested on people the model has not seen:**
 
