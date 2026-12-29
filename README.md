@@ -81,6 +81,7 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 | [`review/`](review/) | [The 135 studies](review/STUDIES.md), a DOI list for Zotero, and every screening decision |
 | [`protocol/`](protocol/) | Scoping review protocol ([registered on OSF](https://osf.io/sahf9)), first-pass and [final](protocol/final-search-strategies.md) search strings, OSF form answers |
 | [`analysis/`](analysis/) | Michigan statistics, code and results |
+| [pilot/](pilot/) | Colab notebook that measures vertebrae and trunk muscles from public CT scans |
 | [`assets/`](assets/) | The 3D vertebra |
 
 ## Run the analysis
