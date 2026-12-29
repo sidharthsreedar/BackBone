@@ -21,4 +21,5 @@ Vertebrae: [TotalSegmentator](https://github.com/wasserth/TotalSegmentator). Mus
 
 ## Status
 
-The measuring code was tested on TotalSegmentator's sample CT, with stand-in muscle outlines. The full notebook has not been run in Colab yet.
+- 29 December 2026: first full run in Colab worked on one person (sub-000). Outlines of L1 to L5 and all four muscles looked right on the check picture.
+- Next: all 100 people. Results save to the user's Google Drive after each person.
