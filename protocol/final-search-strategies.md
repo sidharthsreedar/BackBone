@@ -3,7 +3,7 @@
 **Review:** does vertebral shape predict trunk muscle size? A scoping review  
 **Author:** Sidharth Sreedar  
 **Registration:** [osf.io/sahf9](https://osf.io/sahf9)  
-**Status:** draft for a librarian to check, 28 December 2026. The final searches have not been run.
+**Status:** draft for a librarian to check, 28 December 2026. Search H added 29 December 2026. The final searches have not been run.
 
 ## The question
 
@@ -16,8 +16,9 @@ In healthy adults, how much of trunk muscle size is explained by age, sex, heigh
 3. Do the Scopus, Web of Science and Embase versions look right? Outside PubMed, only A (all three) and B (Scopus) have been run.
 4. Searches C and E are limited to healthy or general groups. Is that filter too strict?
 5. Is there another database worth adding?
+6. Search H: are any words missing for the parts of the vertebra or for muscle attachments? Is it too broad?
 
-## The seven searches
+## The eight searches
 
 | Search | What it finds | Status | PubMed, 28 Dec 2026 |
 |---|---|---|---|
@@ -28,13 +29,17 @@ In healthy adults, how much of trunk muscle size is explained by age, sex, heigh
 | E | Lumbar curve and muscle size | New | 184 |
 | F | Trunk muscle in population studies | New | 96 |
 | G | Vertebral size and any muscle | New | 67 |
-| All | Duplicates removed | | 1,683 |
+| H | Vertebral parts, muscle attachments and muscle size | New | 239 (29 Dec) |
+| A to G | Duplicates removed | | 1,683 |
+| A to H | Duplicates removed | | 1,837 (29 Dec) |
 
-A to D are the searches in the registered protocol. Their PubMed strings have not changed. E, F and G are new. No language, date or species limits are set.
+A to D are the searches in the registered protocol. Their PubMed strings have not changed. E, F, G and H are new. No language, date or species limits are set.
 
 ## Test against known studies
 
 The first pass found 135 studies, and 113 of them are in PubMed. Searches A to D catch 97 of the 113. Adding E, F and G catches 107, for 204 more records to screen.
+
+Search H adds none of the six still missed. It was added to cover the part-by-part question, not to raise this count.
 
 The six still missed:
 
@@ -230,6 +235,36 @@ TS=("vertebral body area" OR "vertebral area" OR "vertebral body size" OR "verte
 
 ```text
 ('vertebral body area' OR 'vertebral area' OR 'vertebral body size' OR 'vertebral size' OR 'vertebral body volume' OR 'vertebral volume' OR 'vertebral cross-sectional area' OR 'vertebral body cross-sectional area' OR 'spine length' OR 'spinal length'):ti,ab,kw AND (muscle OR muscles OR sarcopenia):ti,ab,kw
+```
+
+## H. Vertebral parts, muscle attachments and muscle size
+
+Added 29 December 2026. It looks for studies that compare the size or angle of any part of the vertebra (spinous, transverse and articular processes, lamina, pedicle, facet joints) or a muscle attachment site with trunk muscle size.
+
+**PubMed test, 29 December 2026:** 239 records, 153 of them not found by A to G. It catches seven of the eight closest studies on this question. The eighth, Stokes 2005, does not name the bone parts in its abstract, and search A catches it. The words were chosen after reading those eight studies, so the test flatters the search.
+
+### PubMed
+
+```text
+(paraspinal[tiab] OR "paravertebral muscle*"[tiab] OR multifidus[tiab] OR multifidi[tiab] OR "erector spinae"[tiab] OR longissimus[tiab] OR iliocostalis[tiab] OR psoas[tiab] OR "quadratus lumborum"[tiab] OR "trunk muscle*"[tiab] OR "back muscle*"[tiab] OR "lumbar muscle*"[tiab] OR "spinal muscle*"[tiab]) AND ((("spinous process*"[tiab] OR "transverse process*"[tiab] OR "articular process*"[tiab] OR "costal process*"[tiab] OR "mammillary process*"[tiab] OR "accessory process*"[tiab] OR lamina[tiab] OR laminae[tiab] OR laminar[tiab] OR pedicle[tiab] OR pedicles[tiab] OR "posterior element*"[tiab] OR "vertebral arch*"[tiab] OR "neural arch*"[tiab] OR "facet joint*"[tiab] OR "facet orientation"[tiab] OR "facet angle*"[tiab] OR "facet tropism"[tiab] OR zygapophysial[tiab] OR zygapophyseal[tiab]) AND ("cross-sectional area*"[tiab] OR CSA[tiab] OR "muscle size"[tiab] OR "muscle volume*"[tiab] OR "muscle area*"[tiab] OR "muscle mass"[tiab] OR "muscle thickness"[tiab] OR "muscle morpholog*"[tiab] OR "muscle morphometr*"[tiab] OR "muscle atrophy"[tiab] OR "muscle geometry"[tiab] OR "muscle architecture"[tiab])) OR (("muscle attachment*"[tiab] OR "muscular attachment*"[tiab] OR "attachment site*"[tiab] OR "attachment area*"[tiab] OR "attachment point*"[tiab] OR "insertion site*"[tiab] OR "insertion area*"[tiab] OR enthesis[tiab] OR entheses[tiab] OR entheseal[tiab]) AND (("cross-sectional area*"[tiab] OR CSA[tiab] OR "muscle size"[tiab] OR "muscle volume*"[tiab] OR "muscle area*"[tiab] OR "muscle mass"[tiab] OR "muscle thickness"[tiab] OR "muscle morpholog*"[tiab] OR "muscle morphometr*"[tiab] OR "muscle atrophy"[tiab] OR "muscle geometry"[tiab] OR "muscle architecture"[tiab]) OR (length[tiab] OR width[tiab] OR height[tiab] OR size[tiab] OR volume[tiab] OR angle[tiab] OR angles[tiab] OR orientation[tiab] OR tropism[tiab] OR shape[tiab] OR morpholog*[tiab] OR morphometr*[tiab] OR dimension*[tiab] OR geometr*[tiab]))))
+```
+
+### Scopus, advanced search
+
+```text
+TITLE-ABS(paraspinal OR "paravertebral muscle*" OR multifidus OR multifidi OR "erector spinae" OR longissimus OR iliocostalis OR psoas OR "quadratus lumborum" OR "trunk muscle*" OR "back muscle*" OR "lumbar muscle*" OR "spinal muscle*") AND ((TITLE-ABS("spinous process*" OR "transverse process*" OR "articular process*" OR "costal process*" OR "mammillary process*" OR "accessory process*" OR lamina OR laminae OR laminar OR pedicle OR pedicles OR "posterior element*" OR "vertebral arch*" OR "neural arch*" OR "facet joint*" OR "facet orientation" OR "facet angle*" OR "facet tropism" OR zygapophysial OR zygapophyseal) AND TITLE-ABS("cross-sectional area*" OR CSA OR "muscle size" OR "muscle volume*" OR "muscle area*" OR "muscle mass" OR "muscle thickness" OR "muscle morpholog*" OR "muscle morphometr*" OR "muscle atrophy" OR "muscle geometry" OR "muscle architecture")) OR (TITLE-ABS("muscle attachment*" OR "muscular attachment*" OR "attachment site*" OR "attachment area*" OR "attachment point*" OR "insertion site*" OR "insertion area*" OR enthesis OR entheses OR entheseal) AND TITLE-ABS("cross-sectional area*" OR CSA OR "muscle size" OR "muscle volume*" OR "muscle area*" OR "muscle mass" OR "muscle thickness" OR "muscle morpholog*" OR "muscle morphometr*" OR "muscle atrophy" OR "muscle geometry" OR "muscle architecture" OR length OR width OR height OR size OR volume OR angle OR angles OR orientation OR tropism OR shape OR morpholog* OR morphometr* OR dimension* OR geometr*)))
+```
+
+### Web of Science Core Collection, advanced search
+
+```text
+TS=(paraspinal OR "paravertebral muscle*" OR multifidus OR multifidi OR "erector spinae" OR longissimus OR iliocostalis OR psoas OR "quadratus lumborum" OR "trunk muscle*" OR "back muscle*" OR "lumbar muscle*" OR "spinal muscle*") AND ((TS=("spinous process*" OR "transverse process*" OR "articular process*" OR "costal process*" OR "mammillary process*" OR "accessory process*" OR lamina OR laminae OR laminar OR pedicle OR pedicles OR "posterior element*" OR "vertebral arch*" OR "neural arch*" OR "facet joint*" OR "facet orientation" OR "facet angle*" OR "facet tropism" OR zygapophysial OR zygapophyseal) AND TS=("cross-sectional area*" OR CSA OR "muscle size" OR "muscle volume*" OR "muscle area*" OR "muscle mass" OR "muscle thickness" OR "muscle morpholog*" OR "muscle morphometr*" OR "muscle atrophy" OR "muscle geometry" OR "muscle architecture")) OR (TS=("muscle attachment*" OR "muscular attachment*" OR "attachment site*" OR "attachment area*" OR "attachment point*" OR "insertion site*" OR "insertion area*" OR enthesis OR entheses OR entheseal) AND TS=("cross-sectional area*" OR CSA OR "muscle size" OR "muscle volume*" OR "muscle area*" OR "muscle mass" OR "muscle thickness" OR "muscle morpholog*" OR "muscle morphometr*" OR "muscle atrophy" OR "muscle geometry" OR "muscle architecture" OR length OR width OR height OR size OR volume OR angle OR angles OR orientation OR tropism OR shape OR morpholog* OR morphometr* OR dimension* OR geometr*)))
+```
+
+### Embase, advanced search
+
+```text
+(paraspinal OR 'paravertebral muscle*' OR multifidus OR multifidi OR 'erector spinae' OR longissimus OR iliocostalis OR psoas OR 'quadratus lumborum' OR 'trunk muscle*' OR 'back muscle*' OR 'lumbar muscle*' OR 'spinal muscle*'):ti,ab,kw AND ((('spinous process*' OR 'transverse process*' OR 'articular process*' OR 'costal process*' OR 'mammillary process*' OR 'accessory process*' OR lamina OR laminae OR laminar OR pedicle OR pedicles OR 'posterior element*' OR 'vertebral arch*' OR 'neural arch*' OR 'facet joint*' OR 'facet orientation' OR 'facet angle*' OR 'facet tropism' OR zygapophysial OR zygapophyseal):ti,ab,kw AND ('cross-sectional area*' OR csa OR 'muscle size' OR 'muscle volume*' OR 'muscle area*' OR 'muscle mass' OR 'muscle thickness' OR 'muscle morpholog*' OR 'muscle morphometr*' OR 'muscle atrophy' OR 'muscle geometry' OR 'muscle architecture'):ti,ab,kw) OR (('muscle attachment*' OR 'muscular attachment*' OR 'attachment site*' OR 'attachment area*' OR 'attachment point*' OR 'insertion site*' OR 'insertion area*' OR enthesis OR entheses OR entheseal):ti,ab,kw AND ('cross-sectional area*' OR csa OR 'muscle size' OR 'muscle volume*' OR 'muscle area*' OR 'muscle mass' OR 'muscle thickness' OR 'muscle morpholog*' OR 'muscle morphometr*' OR 'muscle atrophy' OR 'muscle geometry' OR 'muscle architecture' OR length OR width OR height OR size OR volume OR angle OR angles OR orientation OR tropism OR shape OR morpholog* OR morphometr* OR dimension* OR geometr*):ti,ab,kw))
 ```
 
 ## AI use
