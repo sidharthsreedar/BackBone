@@ -31,18 +31,24 @@ The reporting checklist for scoping reviews ([Tricco 2018](https://doi.org/10.73
 | 21 | Conclusions | Conclusion | After results |
 | 22 | Funding of the review, and of the included studies | Statements, results tables | Review drafted. Study funding still to be charted |
 
-## Journal of Contemporary Chiropractic
+## Journal of the Canadian Chiropractic Association (JCCA)
 
-First choice since 29 December 2026. From the journal's [author page](https://journal.parker.edu/for-authors), read the same day. The page is short. It gives no word limit, AI policy or preprint policy.
+First choice since 29 December 2026. It is free for authors, open access and listed in PubMed and PubMed Central. Rules are from its [submission policy](https://chiropractic.ca/jcca-online/submission-policy/), read the same day. The page doesn't mention AI or preprints, but says the journal follows [ICMJE](https://www.icmje.org/).
 
 | Rule | Status |
 | --- | --- |
-| No fees, and open access | Fine |
-| Not published before, or explained in the comments to the editor | Ask the editor about the preprint |
-| Word, OpenOffice or RTF file | Export to Word at the end |
-| Single-spaced, 12-point font, italics and not underlining | At the end |
-| Tables and figures placed in the text where they belong | Tables done. Figures later |
-| Web links given for references | Done |
-| ICMJE recommendations for style and references | Change references from Harvard to numbered at the end |
+| No author fees | Fine |
+| Not published or submitted elsewhere, unless stated | Ask the editor about the preprint, then declare it with a link |
+| Nothing in the paper that identifies the author | Remove name, affiliation, and GitHub and OSF links from the review copy |
+| Word file, Times New Roman, 12-point, double-spaced | At the end |
+| Abstract of 150 words or fewer | Written last |
+| Introduction, methods, results, discussion, conclusions | Introduction and methods drafted |
+| Numbered references in order of first mention, as superscripts | Change from Harvard at the end |
+| Each table and figure on its own page, with a number and short title | At the end |
+| Reporting checklist | PRISMA-ScR, above |
+| Signed cover letter with conflicts and funding | At submission |
+| Signed copyright form | At submission. Check how it fits with the preprint's license |
 | AI use disclosed, as ICMJE asks | In the methods. Repeat it in the cover letter |
-| About the science or practice of chiropractic | Add why this matters to chiropractors |
+| Of interest to chiropractors | Add why this matters to chiropractors |
+
+Backup: Journal of Contemporary Chiropractic. Free and open access, but only one of its articles was found in PubMed.
