@@ -33,7 +33,7 @@ The reporting checklist for scoping reviews ([Tricco 2018](https://doi.org/10.73
 
 ## Journal of the Canadian Chiropractic Association (JCCA)
 
-First choice since 29 December 2026. It is free for authors, open access and listed in PubMed and PubMed Central. Rules are from its [submission policy](https://chiropractic.ca/jcca-online/submission-policy/), read the same day. The page doesn't mention AI or preprints, but says the journal follows [ICMJE](https://www.icmje.org/).
+Target journal since 29 December 2026. It is free for authors, open access and listed in PubMed and PubMed Central. Rules are from its [submission policy](https://chiropractic.ca/jcca-online/submission-policy/), read the same day. The page doesn't mention AI or preprints, but says the journal follows [ICMJE](https://www.icmje.org/).
 
 | Rule | Status |
 | --- | --- |
@@ -50,10 +50,3 @@ First choice since 29 December 2026. It is free for authors, open access and lis
 | Signed [copyright form](https://chiropractic.ca/wp-content/uploads/2025/03/JCCA_Copyright_Assignment_2025.pdf) | It asks the author to assign copyright, and appears to ask for a promise that the work is unpublished. Ask the editor if a preprint is allowed before posting one |
 | AI use disclosed, as ICMJE asks | In the methods. Add the model version, dates and instructions as Appendix 2, and repeat it in the cover letter |
 | Of interest to chiropractors | Added to the introduction. Return to it in the discussion |
-
-What JCCA has published, checked 29 December 2026:
-
-- **Preprints:** one paper was on [Research Square](https://www.researchsquare.com/article/rs-48402/v1) in July 2020 and in [JCCA](https://chiropractic.ca/wp-content/uploads/2021/09/121527-1_Chiro_65_2i_Cotei.pdf) in August 2021. The JCCA version does not mention the preprint.
-- **AI:** a [2026 survey](https://pmc.ncbi.nlm.nih.gov/articles/PMC13229147/) used Claude to code answers, checked part of it by hand, and listed it as a limitation. A [2025 paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC12520750/) and a [2026 case report](https://pmc.ncbi.nlm.nih.gov/articles/PMC13623046/) named the AI tools they used in the acknowledgments. No paper was found where AI screened studies or drafted text.
-
-Backup: Journal of Contemporary Chiropractic. Free and open access, but only one of its articles was found in PubMed.
