@@ -116,7 +116,7 @@ python analysis/michigan_statistics.py path/to/derstine_sma_reference_2024.csv
 ## Data and AI use
 
 - **No scans or personal data are stored here.** The Michigan data belong to their authors ([Derstine 2024](https://doi.org/10.1038/s41598-024-71613-x)) and are licensed CC BY-NC 4.0. New Mexico scans will never be uploaded, because its data use agreement does not allow sharing them.
-- **AI use.** Claude (Anthropic) helped write the code and text. 
+- **AI use.** Described in the [protocol](protocol/scoping-review-protocol.md#ai-use).
 
 ## License
 
