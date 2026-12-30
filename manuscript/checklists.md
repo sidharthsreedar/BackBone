@@ -39,16 +39,16 @@ First choice since 29 December 2026. It is free for authors, open access and lis
 | --- | --- |
 | No author fees | Fine |
 | Not published or submitted elsewhere, unless stated | Ask the editor about the preprint, then declare it with a link |
-| Nothing in the paper that identifies the author | Remove name, affiliation, and GitHub and OSF links from the review copy |
-| Word file, Times New Roman, 12-point, double-spaced | At the end |
+| Nothing in the paper that identifies the author | Done in the review copy. The names and links are in the title page section |
+| Word file, Times New Roman, 12-point, double-spaced | Done for the draft. Repeat for the final text |
 | Abstract of 150 words or fewer | Written last |
 | Introduction, methods, results, discussion, conclusions | Introduction and methods drafted |
-| Numbered references in order of first mention, as superscripts | Change from Harvard at the end |
-| Each table and figure on its own page, with a number and short title | At the end |
+| Numbered references in order of first mention, as superscripts | Done. Renumber when new studies are cited |
+| Each table and figure on its own page, with a number and short title | Tables done. Figures later |
 | Reporting checklist | PRISMA-ScR, above |
 | Signed cover letter with conflicts and funding | At submission |
 | Signed copyright form | At submission. Check how it fits with the preprint's license |
-| AI use disclosed, as ICMJE asks | In the methods. Repeat it in the cover letter |
-| Of interest to chiropractors | Add why this matters to chiropractors |
+| AI use disclosed, as ICMJE asks | In the methods. Add the model version, dates and instructions as Appendix 2, and repeat it in the cover letter |
+| Of interest to chiropractors | Added to the introduction. Return to it in the discussion |
 
 Backup: Journal of Contemporary Chiropractic. Free and open access, but only one of its articles was found in PubMed.
