@@ -1,6 +1,6 @@
 # BackBone study plan: vertebral shape and expected muscle
 
-Sidharth Sreedar · written 26 December 2026, updated 31 December 2026 · working plan. The scoping review is [registered on OSF](https://osf.io/sahf9). The studies below are not registered yet
+Sidharth Sreedar · written 26 December 2026, updated 1 January 2027 · working plan. The scoping review is [registered on OSF](https://osf.io/sahf9). The studies below are not registered yet
 
 **Question:** does the 3D shape of the lumbar vertebrae predict trunk muscle size beyond age, sex, height, weight and vertebral size?
 
@@ -69,7 +69,9 @@ Sidharth Sreedar · written 26 December 2026, updated 31 December 2026 · workin
 
 **First result, models 1 and 2 (27 December 2026):** run on the public [Michigan dataset](https://doi.org/10.7302/ccds-9q38), using 2,171 kidney donor candidates aged 20-60 with an L3 slice. The outcome is total trunk muscle area at L3, not paraspinal volume, so these numbers are a guide and not this study’s baseline. In people the model had not seen, age and sex explained 73% and adding height and weight raised it to 82%. Within one sex, model 2 explained 40% in women and 38% in men. Height², or height × mass, did no better than plain height and weight.
 
-**Second result, models 1 to 3 in our pilot (31 December 2026):** L1-L5 muscle volume in 94 healthy volunteers aged 22-88. For all four muscles together, age and sex explained 69% in people the model had not seen, height and weight raised it to 80%, and bone volume and spine length to 84%. With muscle divided by spine length, the last step fell to 1 point (77% to 78%). Exploratory. [Full findings](../pilot/RESULTS.md).
+**Second result, models 1 to 3 in our pilot (1 January 2027):** L1-L5 muscle volume in 96 healthy volunteers aged 22-88. For all four muscles together, age and sex explained 69% in people the model had not seen, height and weight raised it to 80%, and bone volume and spine length to 84%. With muscle divided by spine length, the last step fell to 1 point (77% to 78%). Exploratory. [Full findings](../pilot/RESULTS.md).
+
+**Number of lumbar vertebrae (added 1 January 2027):** at least 4 of the 100 pilot volunteers have four or six lumbar vertebrae. Count them in every scan from the ribs and sacrum, and decide before Study 1 is registered whether these people are left out. The pilot leaves them out.
 
 **What it changes:** report shape’s gain as a share of the muscle variation that body size leaves unexplained, as well as in percentage points. A 2-point gain means different things when the baseline is 82%, 60% or 40%. With 400 people the study can detect shape explaining 5% of what is left over, whatever the baseline. With 200 people of one sex it can detect about 10%.
 

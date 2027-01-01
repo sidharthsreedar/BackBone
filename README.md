@@ -52,12 +52,12 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 
 ## Second result: our pilot, whole lumbar spine
 
-Vertebrae and trunk muscles from L1 to L5, measured in 3D in 94 of 100 healthy volunteers aged 22-88. Percent of the difference in muscle volume explained in people the model had not seen:
+Vertebrae and trunk muscles from L1 to L5, measured in 3D in 96 of 100 healthy volunteers aged 22-88. The other four have four or six lumbar vertebrae instead of five. Percent of the difference in muscle volume explained in people the model had not seen:
 
 | Model | Multifidus | Erector spinae | Psoas | Quadratus lumborum | All four |
 |---|---|---|---|---|---|
-| 1: age, sex | 36% | 57% | 72% | 61% | 69% |
-| 2: height, weight added | 49% | 69% | 76% | 71% | 80% |
+| 1: age, sex | 37% | 57% | 72% | 61% | 69% |
+| 2: height, weight added | 49% | 69% | 77% | 71% | 80% |
 | 3: bone volume, spine length added | 50% | 72% | 79% | 73% | 84% |
 
 **Bone size adds little.** Once muscle is divided by spine length, its gain falls from 4 points to 1. Multifidus is the least explained, so it has the most room left for shape. This is exploratory, the intervals are wide, and shape itself has not been tested yet. [Full findings and checks](pilot/RESULTS.md).
@@ -94,8 +94,9 @@ Vertebrae and trunk muscles from L1 to L5, measured in 3D in 94 of 100 healthy v
 - [x] [Pilot notebook](pilot/) works on a first person, 29 December 2026
 - [x] Account approved for the [New Mexico Decedent Image Database](https://nmdid.unm.edu/)
 - [x] Measure vertebrae and trunk muscles in 100 healthy volunteers, 31 December 2026
-- [x] Check the outlines and run models 1 to 3 ([findings](pilot/RESULTS.md)). 94 of 100 are usable
-- [ ] Fix the six mislabeled spines, then post the measurements
+- [x] Check the outlines and run models 1 to 3 ([findings](pilot/RESULTS.md))
+- [x] Sort out six mislabeled spines, 1 January 2027: two fixed, four have [four or six lumbar vertebrae](pilot/RESULTS.md#four-people-with-a-different-number-of-lumbar-vertebrae). 96 of 100 are used
+- [ ] Count the lumbar vertebrae in everyone, then post the measurements
 - [ ] Second pass: split each vertebra into [seven parts](plan/vertebral-parts.md) and compare every part with each trunk muscle
 - [ ] First look: does vertebral shape add anything in these 100? This is exploratory, not the final test.
 - [ ] Register Study 1 on OSF, with the model and the test fixed in advance
