@@ -20,7 +20,7 @@ Sidharth Sreedar · written 26 December 2026, updated 1 January 2027 · working 
 
 ## Study 1: pilot in 3D
 
-**Scans:** 400 adults from the [New Mexico Decedent Image Database](https://nmdid.unm.edu/), a free research archive of more than 15,000 whole-body CTs with 1 mm slices (45). Take ages 20-60 with recorded height and weight, balanced by sex. Exclude decomposition, spine trauma, spine surgery and wasting illness.
+**Scans:** 400 adults from the [New Mexico Decedent Image Database](https://nmdid.unm.edu/), a free research archive of more than 15,000 whole-body CTs with 1 mm slices (45). Take ages 20-60 with recorded height and weight, balanced by sex. Use only people with exactly five lumbar vertebrae. Exclude decomposition, spine trauma, spine surgery and wasting illness.
 
 **Outcome:** total paraspinal muscle volume from L1 to L5. Every other trunk muscle that can be outlined reliably is a secondary outcome.
 
@@ -71,7 +71,7 @@ Sidharth Sreedar · written 26 December 2026, updated 1 January 2027 · working 
 
 **Second result, models 1 to 3 in our pilot (1 January 2027):** L1-L5 muscle volume in 96 healthy volunteers aged 22-88. For all four muscles together, age and sex explained 69% in people the model had not seen, height and weight raised it to 80%, and bone volume and spine length to 84%. With muscle divided by spine length, the last step fell to 1 point (77% to 78%). Exploratory. [Full findings](../pilot/RESULTS.md).
 
-**Number of lumbar vertebrae (added 1 January 2027):** at least 4 of the 100 pilot volunteers have four or six lumbar vertebrae. Count them in every scan from the ribs and sacrum, and decide before Study 1 is registered whether these people are left out. The pilot leaves them out.
+**Number of lumbar vertebrae (added 1 January 2027):** at least 4 of the 100 pilot volunteers have four or six lumbar vertebrae. **Rule for the pilot and Study 1: only people with exactly five lumbar vertebrae are included.** They are counted in every scan from the ribs and sacrum, before any muscle result is looked at, and the number left out is reported. The rule was set before any New Mexico scan was requested. The count in the other 96 pilot volunteers is still being checked.
 
 **What it changes:** report shape’s gain as a share of the muscle variation that body size leaves unexplained, as well as in percentage points. A 2-point gain means different things when the baseline is 82%, 60% or 40%. With 400 people the study can detect shape explaining 5% of what is left over, whatever the baseline. With 200 people of one sex it can detect about 10%.
 
