@@ -9,7 +9,7 @@
 
 **Does the 3D shape of your vertebrae predict how much trunk muscle you should have?**
 
-[The idea](plan/ideas.md) · [Study plan](plan/study-plan.md) · [135 studies](review/STUDIES.md) · [Michigan statistics](analysis/README.md) · [Review protocol](protocol/scoping-review-protocol.md) · [Turn the bone yourself](assets/L3.stl)
+[The idea](plan/ideas.md) · [Study plan](plan/study-plan.md) · [135 studies](review/STUDIES.md) · [Pilot findings](pilot/RESULTS.md) · [Michigan statistics](analysis/README.md) · [Review protocol](protocol/scoping-review-protocol.md) · [Turn the bone yourself](assets/L3.stl)
 
 </div>
 
@@ -29,13 +29,13 @@ Each model adds one thing to the last, and is tested on people it has not seen.
 |---|---|---|
 | 1 | Age, sex | Sex matters a lot. Age matters little before about 60 |
 | 2 | Height, weight | Weight does most of the work. Much less is explained within one sex |
-| 3 | Vertebral size, spine length | Little sign that it adds anything beyond body size |
+| 3 | Vertebral size, spine length | Little sign that it adds anything beyond body size, [in our pilot too](pilot/RESULTS.md) |
 | 4 | Lumbar curve, vertebral position | Studies disagree |
 | **5** | **3D vertebral shape** | **No study found** |
 
 If shape adds nothing, that is a result too, and it will be reported.
 
-## First result
+## First result: Michigan, one slice
 
 How much of the difference in L3 trunk muscle area is explained, in 2,171 healthy kidney donor candidates aged 20-60:
 
@@ -49,6 +49,18 @@ How much of the difference in L3 trunk muscle area is explained, in 2,171 health
 **The 82% is mostly the difference between men and women.** Within one sex, about 60% is still unexplained. That is the room vertebral shape has to work with. Height² and height × mass did no better than plain height and weight.
 
 This is all trunk muscle on one slice, not back muscle volume, and the dataset has no bone measurements. [All the statistics are here](analysis/README.md).
+
+## Second result: our pilot, whole lumbar spine
+
+Vertebrae and trunk muscles from L1 to L5, measured in 3D in 94 of 100 healthy volunteers aged 22-88. Percent of the difference in muscle volume explained in people the model had not seen:
+
+| Model | Multifidus | Erector spinae | Psoas | Quadratus lumborum | All four |
+|---|---|---|---|---|---|
+| 1: age, sex | 36% | 57% | 72% | 61% | 69% |
+| 2: height, weight added | 49% | 69% | 76% | 71% | 80% |
+| 3: bone volume, spine length added | 50% | 72% | 79% | 73% | 84% |
+
+**Bone size adds little.** Once muscle is divided by spine length, its gain falls from 4 points to 1. Multifidus is the least explained, so it has the most room left for shape. This is exploratory, the intervals are wide, and shape itself has not been tested yet. [Full findings and checks](pilot/RESULTS.md).
 
 ## The literature so far
 
@@ -81,8 +93,9 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 
 - [x] [Pilot notebook](pilot/) works on a first person, 29 December 2026
 - [x] Account approved for the [New Mexico Decedent Image Database](https://nmdid.unm.edu/)
-- [ ] Measure vertebrae and trunk muscles in 100 healthy volunteers (running)
-- [ ] Check every outline, then post the measurements
+- [x] Measure vertebrae and trunk muscles in 100 healthy volunteers, 31 December 2026
+- [x] Check the outlines and run models 1 to 3 ([findings](pilot/RESULTS.md)). 94 of 100 are usable
+- [ ] Fix the six mislabeled spines, then post the measurements
 - [ ] Second pass: split each vertebra into [seven parts](plan/vertebral-parts.md) and compare every part with each trunk muscle
 - [ ] First look: does vertebral shape add anything in these 100? This is exploratory, not the final test.
 - [ ] Register Study 1 on OSF, with the model and the test fixed in advance
@@ -99,7 +112,7 @@ This is all trunk muscle on one slice, not back muscle volume, and the dataset h
 | [`protocol/`](protocol/) | Scoping review protocol ([registered on OSF](https://osf.io/sahf9)), first-pass and [final](protocol/final-search-strategies.md) search strings, OSF form answers |
 | [`manuscript/`](manuscript/) | Reporting checklist and journal rules for the scoping review |
 | [`analysis/`](analysis/) | Michigan statistics, code and results |
-| [pilot/](pilot/) | Colab notebook that measures vertebrae and trunk muscles from public CT scans |
+| [`pilot/`](pilot/) | Colab notebook that measures vertebrae and trunk muscles from public CT scans, and the [findings](pilot/RESULTS.md) |
 | [`assets/`](assets/) | The 3D vertebra |
 
 ## Run the analysis
@@ -113,9 +126,11 @@ python analysis/models_1_2.py path/to/derstine_sma_reference_2024.csv
 python analysis/michigan_statistics.py path/to/derstine_sma_reference_2024.csv
 ```
 
+The pilot runs in [Google Colab](pilot/README.md). `python pilot/first_look.py` redraws its chart.
+
 ## Data and AI use
 
-- **No scans or personal data are stored here.** The Michigan data belong to their authors ([Derstine 2024](https://doi.org/10.1038/s41598-024-71613-x)) and are licensed CC BY-NC 4.0. New Mexico scans will never be uploaded, because its data use agreement does not allow sharing them.
+- **No scans or personal data are stored here.** The Michigan data belong to their authors ([Derstine 2024](https://doi.org/10.1038/s41598-024-71613-x)) and are licensed CC BY-NC 4.0. The pilot scans are from [Hinge 2026](https://doi.org/10.1038/s41597-026-08157-4), CC BY 4.0. New Mexico scans will never be uploaded, because its data use agreement does not allow sharing them.
 - **AI use.** Described in the [protocol](protocol/scoping-review-protocol.md#ai-use).
 
 ## License

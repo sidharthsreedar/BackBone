@@ -22,4 +22,5 @@ Vertebrae: [TotalSegmentator](https://github.com/wasserth/TotalSegmentator). Mus
 ## Status
 
 - 29 December 2026: first full run in Colab worked on one person (sub-000). Outlines of L1 to L5 and all four muscles looked right on the check picture.
-- Next: all 100 people. Results save to the user's Google Drive after each person.
+- 31 December 2026: all 100 people measured, none failed. 94 are usable and six have mislabeled vertebrae. [Findings](RESULTS.md).
+- Next: fix the six (step 5b in the notebook), then split each vertebra into parts.
