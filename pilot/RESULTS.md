@@ -2,6 +2,8 @@
 
 Updated 1 January 2027. **Exploratory: nothing here was registered in advance or peer reviewed.**
 
+**[See all 100 people: each scan next to its 3D reconstruction](PEOPLE.md)**
+
 **In short:** age, sex, height and weight already explain about 80% of the difference in trunk muscle volume between these people. Bone size and spine length add little. Of the parts of the vertebra, none of the eight planned main pairs passed. Lamina width, a secondary measure, goes with multifidus size and needs testing in new people. Full 3D shape has not been tested yet.
 
 ## Who was measured
@@ -54,10 +56,11 @@ Every vertebra from L1 to L5 was split into [seven parts](../plan/vertebral-part
 ![Partial correlations of the parts with the muscles, and lamina width against multifidus volume](results/parts.png)
 
 1. **None of the eight main pairs passed.** The closest were the vertebral body with psoas (partial correlation 0.22, p = 0.04) and the superior articular processes with multifidus (0.21, p = 0.05). After correcting for eight tests, both are p = 0.3. None improved prediction in held-out people by more than about 1 point.
-2. **Lamina width goes with multifidus size.** Partial correlation 0.40 (0.20 to 0.56), p = 0.0001, or p = 0.001 after correcting for the 12 length and width tests. A lamina 1 mm wider than expected went with about 4 cm³ more multifidus (the average is 235 cm³). In held-out people, multifidus explained rose from 50% to 57%, but the interval for that gain includes zero (-2 to 21 points).
+2. **Lamina width goes with multifidus size.** Partial correlation 0.40 (0.21 to 0.56), p = 0.0001, or p = 0.001 after correcting for the 12 length and width tests. A lamina 1 mm wider than expected went with about 4 cm³ more multifidus (the average is 235 cm³). In held-out people, multifidus explained rose from 50% to 57%, but the interval for that gain includes zero (-2 to 21 points).
    - It is similar in women (0.38) and men (0.39), using ranks (0.39), without three unusual spines (0.40), and after adding whole-vertebra width (0.35). It is there at L2 to L5, but not clearly at L1.
    - One man (sub-029) has both a narrow lamina and a small multifidus for his size. Without him it is weaker but still there: 0.33 (0.13 to 0.51).
    - [Stokes 2005](https://doi.org/10.1016/j.math.2004.08.013) also linked lamina width with multifidus, by ultrasound in other people.
+   - **The other three muscles:** erector spinae 0.26 (0.06 to 0.45), quadratus lumborum 0.15 (-0.06 to 0.35), psoas -0.05 (-0.26 to 0.15). Of the four, only multifidus attaches to the lamina. Once multifidus is accounted for, erector spinae drops to 0.12 (-0.10 to 0.32). The link is stronger for multifidus than for psoas (difference 0.44, 0.15 to 0.73), but not clearly stronger than for erector spinae (0.13, -0.09 to 0.33).
    - It was a **secondary** measure in the plan, not one of the eight main pairs, so it still has to be tested in new people.
 3. **All 140 part-by-level comparisons:** 18 had p < 0.05. Shuffling the data gives about 6 on average and 13 or fewer 95% of the time, so there may be some real signal. No single one passes after correcting for 140 tests (smallest corrected p = 0.14), so none is claimed.
 4. **Adding every part at once made prediction worse** for all four muscles. 96 people are too few for that many measures.
@@ -109,6 +112,9 @@ This is a known variation: among 418 patients with whole-spine MRI, 7.7% had one
 - [`results/models.csv`](results/models.csv): every model, for everyone, women and men
 - [`results/people.csv`](results/people.csv): averages and ranges
 - [`results/vertebra_count.csv`](results/vertebra_count.csv): the number of lumbar vertebrae in each person
+- [`results/parts_by_muscle.csv`](results/parts_by_muscle.csv): every part, summed over L1-L5, against every muscle
+- [`charts.py`](charts.py): the charts on the front page
+- [`3d/`](3d/README.md): how the 3D pictures are made
 - [`results/parts_tests.csv`](results/parts_tests.csv): all 160 tests of the parts
 - [`parts.py`](parts.py): the code for the parts
 - [`vertebral_parts.ipynb`](vertebral_parts.ipynb): the notebook that split the vertebrae

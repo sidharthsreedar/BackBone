@@ -44,6 +44,11 @@ Sidharth Sreedar · written 26 December 2026, updated 1 January 2027 · working 
 
 - **Weakest pair:** vertebral body and psoas could easily come up empty, because vertebral body size did not track psoas volume in older men (7). The bony processes were not tested there.
 - **Test:** does the part add anything after age, sex, height, weight, total vertebral volume and L1-L5 length? Correct the eight main pairs for multiple testing (Holm).
+- **Proposed after the pilot, 1 January 2027, not final until Study 1 is registered:** the pilot found a link between [lamina width and multifidus](../pilot/RESULTS.md#the-seven-parts-of-the-vertebra). Study 1 would test it in new people, as the mean width of the lamina over L1-L5:
+  1. **Main test:** lamina width with multifidus, the only one of the four muscles that attaches to the lamina.
+  2. **Second test:** lamina width with erector spinae, tested with and without multifidus in the model.
+  3. **Comparison:** lamina width with psoas. No link is expected. A link here would suggest that lamina width only stands in for overall muscle size.
+  4. Quadratus lumborum is reported, but is not a main test.
 - **Everything else is exploratory.** Seven parts, five levels and four muscles make 140 volume comparisons, so about 7 would pass p < 0.05 by chance alone. Report all 140 with confidence intervals, whatever they show.
 - **Tool:** [Spine_Subregions](https://github.com/MICN-Lab/Spine_Subregions) ([Da Mutten 2026](https://doi.org/10.1007/s10278-026-02169-7)), which splits the thoracic and lumbar vertebrae into these seven parts on CT. It labels parts but not levels, so combine it with the TotalSegmentator L1-L5 outlines. Its license covers academic, non-commercial use. Check it by eye on a few people before using it on everyone.
 - **Order:** first in the 100 healthy volunteers as an exploratory look, in a second pass after the current run ends. Then fix the method, register it with Study 1, and test it in the 400 new adults.

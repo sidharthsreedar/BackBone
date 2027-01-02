@@ -1,15 +1,17 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/l3-spin-dark.gif">
-  <img src="assets/l3-spin-light.gif" alt="A third lumbar vertebra turning slowly" width="440">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lumbar-spin-dark.gif">
+  <img src="assets/lumbar-spin-light.gif" alt="The average lumbar spine of 96 people turning, with and without its muscles" width="520">
 </picture>
 
 # BackBone
 
 **Does the 3D shape of your vertebrae predict how much trunk muscle you should have?**
 
-[The idea](plan/ideas.md) · [Study plan](plan/study-plan.md) · [135 studies](review/STUDIES.md) · [Pilot findings](pilot/RESULTS.md) · [Michigan statistics](analysis/README.md) · [Review protocol](protocol/scoping-review-protocol.md) · [Turn the bone yourself](assets/L3.stl)
+[Findings](pilot/RESULTS.md) · [All 100 people in 3D](pilot/PEOPLE.md) · [Turn the spine yourself](assets/lumbar-spine-and-muscles.stl) · [Study plan](plan/study-plan.md) · [135 studies](review/STUDIES.md) · [Review protocol](protocol/scoping-review-protocol.md) · [The idea](plan/ideas.md)
+
+<sub>The average L1 to L5 of 96 healthy adults, with the four trunk muscles this project measures (averaged from 91 of them).</sub>
 
 </div>
 
@@ -20,6 +22,82 @@ A scan can show how much muscle someone has. It can't show how much they *should
 BackBone asks whether a person's own lumbar vertebrae can fill in part of that gap.
 
 An independent, unfunded project by Sidharth Sreedar. **Early stage: nothing here has been peer reviewed.**
+
+## What we have found so far
+
+100 healthy volunteers aged 22-88 were measured in 3D from L1 to L5. 96 are used. The other four have four or six lumbar vertebrae instead of five. **All of this is exploratory.**
+
+### 1. Body size explains most of it. Bone size adds little.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="pilot/results/explained-dark.png">
+  <img src="pilot/results/explained-light.png" alt="Percent of the difference in each muscle explained by age and sex, then height and weight, then bone size and spine length" width="760">
+</picture>
+
+</div>
+
+- Age, sex, height and weight explain 80% of the difference in total muscle between people.
+- Bone size and spine length add 4 points. Once muscle is divided by spine length, they add 1.
+- **Half of multifidus is still unexplained**, the most of any muscle. That is where shape has the most room.
+
+### 2. Part by part: lamina width stands out
+
+Every vertebra was split into seven parts, and each part was compared with each muscle **on top of body size and overall bone size**.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="pilot/results/parts-dark.png">
+  <img src="pilot/results/parts-light.png" alt="Left: the link between every part and every muscle. Right: lamina width against multifidus volume" width="860">
+</picture>
+
+<sub>Left: partial correlations. Volumes are summed over L1 to L5, lengths and widths are averaged. 0 means no link. Right: each dot is one person.</sub>
+
+</div>
+
+- **None of the eight main pairs planned in advance passed** after correcting for eight tests.
+- **People with a wider lamina have a larger multifidus:** 0.40 (95% interval 0.21 to 0.56), in women and in men. Multifidus is the only one of the four muscles that attaches to the lamina. Psoas, at the front of the spine, shows nothing (-0.05).
+- Lamina width was a secondary measure, so **it has to show up again in new people** before it counts.
+
+### 3. Within one sex, much less is explained
+
+In 2,171 healthy kidney donor candidates from Michigan, age, sex, height and weight explained 82% of trunk muscle area on one slice. Most of that is the difference between men and women. Within women it was 40%, and within men 38%. [All the statistics](analysis/README.md).
+
+**Next:** full 3D shape in the same 96 people. [Every number, check and limit is here](pilot/RESULTS.md).
+
+## The average vertebrae
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/vertebrae-spin-dark.gif">
+  <img src="assets/vertebrae-spin-light.gif" alt="The average L1, L2, L3, L4 and L5 turning side by side" width="860">
+</picture>
+
+Turn one yourself: [L1](assets/L1.stl) · [L2](assets/L2.stl) · [L3](assets/L3.stl) · [L4](assets/L4.stl) · [L5](assets/L5.stl) · [all five](assets/lumbar-spine.stl) · [with the muscles](assets/lumbar-spine-and-muscles.stl)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/parts-spin-dark.gif">
+  <img src="assets/parts-spin-light.gif" alt="The average L3 turning, with its seven parts in different colors" width="460">
+</picture>
+
+<sub>The seven parts, on the average L3.</sub>
+
+</div>
+
+Each one is the average of 96 real vertebrae. [How they were made](pilot/3d/README.md).
+
+## The 100 people
+
+<div align="center">
+
+<a href="pilot/PEOPLE.md"><img src="pilot/people/wall.jpg" alt="The lumbar spines of 100 people in 3D" width="860"></a>
+
+**[See every person: their scan next to their 3D spine](pilot/PEOPLE.md)**
+
+</div>
 
 ## The question, one step at a time
 
@@ -34,37 +112,6 @@ Each model adds one thing to the last, and is tested on people it has not seen.
 | **5** | **3D vertebral shape** | **No study found** |
 
 If shape adds nothing, that is a result too, and it will be reported.
-
-## First result: Michigan, one slice
-
-How much of the difference in L3 trunk muscle area is explained, in 2,171 healthy kidney donor candidates aged 20-60:
-
-| Model | Everyone | Women | Men |
-|---|---|---|---|
-| 1: age, sex | 73% | 5% | 1% |
-| 2: height, weight added | 82% | 40% | 38% |
-
-<img src="analysis/results/models_1_2.png" alt="Muscle area explained by each model, for everyone, women and men" width="620">
-
-**The 82% is mostly the difference between men and women.** Within one sex, about 60% is still unexplained. That is the room vertebral shape has to work with. Height² and height × mass did no better than plain height and weight.
-
-This is all trunk muscle on one slice, not back muscle volume, and the dataset has no bone measurements. [All the statistics are here](analysis/README.md).
-
-## Second result: our pilot, whole lumbar spine
-
-Vertebrae and trunk muscles from L1 to L5, measured in 3D in 96 of 100 healthy volunteers aged 22-88. The other four have four or six lumbar vertebrae instead of five. Percent of the difference in muscle volume explained in people the model had not seen:
-
-| Model | Multifidus | Erector spinae | Psoas | Quadratus lumborum | All four |
-|---|---|---|---|---|---|
-| 1: age, sex | 37% | 57% | 72% | 61% | 69% |
-| 2: height, weight added | 49% | 69% | 77% | 71% | 80% |
-| 3: bone volume, spine length added | 50% | 72% | 79% | 73% | 84% |
-
-**Bone size adds little.** Once muscle is divided by spine length, its gain falls from 4 points to 1. Multifidus is the least explained, so it has the most room left for shape.
-
-**Part by part:** each vertebra was also split into seven parts. None of the eight planned main pairs of a part and a muscle passed. **Lamina width**, a secondary measure, went with multifidus size beyond body and bone size (partial correlation 0.40, 95% interval 0.20 to 0.56), in women and in men. It has to be tested in new people.
-
-This is exploratory, the intervals are wide, and full 3D shape has not been tested yet. [Full findings and checks](pilot/RESULTS.md).
 
 ## The literature so far
 
@@ -103,6 +150,7 @@ This is exploratory, the intervals are wide, and full 3D shape has not been test
 - [x] Count the lumbar vertebrae in everyone, 1 January 2027: [96 of 100 have five](pilot/results/vertebra_count.csv)
 - [ ] Post the measurements for each person
 - [x] Second pass: split each vertebra into [seven parts](plan/vertebral-parts.md) and compare every part with each trunk muscle, 1 January 2027 ([result](pilot/RESULTS.md#the-seven-parts-of-the-vertebra))
+- [x] Average the vertebrae and muscles, and [show all 100 people in 3D](pilot/PEOPLE.md), 1 January 2027
 - [ ] First look: does vertebral shape add anything in these 100? This is exploratory, not the final test.
 - [ ] Register Study 1 on OSF, with the model and the test fixed in advance
 - [ ] **Study 1:** test the fixed model in about 400 new adults
@@ -118,8 +166,8 @@ This is exploratory, the intervals are wide, and full 3D shape has not been test
 | [`protocol/`](protocol/) | Scoping review protocol ([registered on OSF](https://osf.io/sahf9)), first-pass and [final](protocol/final-search-strategies.md) search strings, OSF form answers |
 | [`manuscript/`](manuscript/) | Reporting checklist and journal rules for the scoping review |
 | [`analysis/`](analysis/) | Michigan statistics, code and results |
-| [`pilot/`](pilot/) | Colab notebook that measures vertebrae and trunk muscles from public CT scans, and the [findings](pilot/RESULTS.md) |
-| [`assets/`](assets/) | The 3D vertebra |
+| [`pilot/`](pilot/) | Notebooks that measure vertebrae and trunk muscles from public CT scans, the [findings](pilot/RESULTS.md), [all 100 people](pilot/PEOPLE.md), and the [3D scripts](pilot/3d/README.md) |
+| [`assets/`](assets/) | The average vertebrae and muscles in 3D |
 
 ## Run the analysis
 
@@ -132,13 +180,14 @@ python analysis/models_1_2.py path/to/derstine_sma_reference_2024.csv
 python analysis/michigan_statistics.py path/to/derstine_sma_reference_2024.csv
 ```
 
-The pilot runs in [Google Colab](pilot/README.md). `python pilot/first_look.py` redraws its chart.
+The pilot runs in [Google Colab](pilot/README.md). `python pilot/charts.py` redraws the charts on this page.
 
 ## Data and AI use
 
-- **No scans or personal data are stored here.** The Michigan data belong to their authors ([Derstine 2024](https://doi.org/10.1038/s41598-024-71613-x)) and are licensed CC BY-NC 4.0. The pilot scans are from [Hinge 2026](https://doi.org/10.1038/s41597-026-08157-4), CC BY 4.0. New Mexico scans will never be uploaded, because its data use agreement does not allow sharing them.
+- **No raw scans are stored here.** The pictures and 3D shapes come from [Hinge 2026](https://doi.org/10.1038/s41597-026-08157-4), a public dataset of healthy volunteers shared under CC BY 4.0. They were cropped, colored and rebuilt in 3D for this project. The Michigan data belong to their authors ([Derstine 2024](https://doi.org/10.1038/s41598-024-71613-x)) and are licensed CC BY-NC 4.0.
+- **New Mexico scans will never be uploaded, and neither will pictures of them.** Their data use agreement does not allow it.
 - **AI use.** Described in the [protocol](protocol/scoping-review-protocol.md#ai-use).
 
 ## License
 
-Code is under the [MIT License](LICENSE). Text and review tables are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Results in `analysis/results/` come from CC BY-NC 4.0 data, so use them for non-commercial purposes only. The vertebra in `assets/` is from [BodyParts3D](https://doi.org/10.1093/nar/gkn613), © The Database Center for Life Science, licensed under [CC Attribution-Share Alike 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/).
+Code is under the [MIT License](LICENSE). Text and review tables are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Results in `analysis/results/` come from CC BY-NC 4.0 data, so use them for non-commercial purposes only. The 3D shapes in `assets/` and the pictures in `pilot/people/` are made from [Hinge 2026](https://doi.org/10.1038/s41597-026-08157-4) and shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
