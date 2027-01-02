@@ -24,4 +24,5 @@ Vertebrae: [TotalSegmentator](https://github.com/wasserth/TotalSegmentator). Mus
 - 29 December 2026: first full run in Colab worked on one person (sub-000). Outlines of L1 to L5 and all four muscles looked right on the check picture.
 - 31 December 2026: all 100 people measured, none failed. [Findings](RESULTS.md).
 - 1 January 2027: six mislabeled spines looked at again (step 5b). Two fixed, and four have four or six lumbar vertebrae, so 96 are used.
-- Next: count the lumbar vertebrae in everyone, then split each vertebra into parts.
+- 1 January 2027: [lumbar vertebrae counted](results/vertebra_count.csv) in everyone with [`count_vertebrae.ipynb`](count_vertebrae.ipynb). The other 96 all have five.
+- Next: split each vertebra into parts.

@@ -96,7 +96,8 @@ Vertebrae and trunk muscles from L1 to L5, measured in 3D in 96 of 100 healthy v
 - [x] Measure vertebrae and trunk muscles in 100 healthy volunteers, 31 December 2026
 - [x] Check the outlines and run models 1 to 3 ([findings](pilot/RESULTS.md))
 - [x] Sort out six mislabeled spines, 1 January 2027: two fixed, four have [four or six lumbar vertebrae](pilot/RESULTS.md#four-people-with-a-different-number-of-lumbar-vertebrae). 96 of 100 are used
-- [ ] Count the lumbar vertebrae in everyone, then post the measurements
+- [x] Count the lumbar vertebrae in everyone, 1 January 2027: [96 of 100 have five](pilot/results/vertebra_count.csv)
+- [ ] Post the measurements for each person
 - [ ] Second pass: split each vertebra into [seven parts](plan/vertebral-parts.md) and compare every part with each trunk muscle
 - [ ] First look: does vertebral shape add anything in these 100? This is exploratory, not the final test.
 - [ ] Register Study 1 on OSF, with the model and the test fixed in advance

@@ -58,14 +58,19 @@ The software tries to name five lumbar vertebrae. In four people it could not do
 
 This is a known variation: among 418 patients with whole-spine MRI, 7.7% had one vertebra more or fewer than usual ([Tins 2016](https://doi.org/10.1007/s13244-016-0468-7)). "L1 to L5" does not mean the same bones in these people, so they are left out of the main numbers. Adding three of them back, using their lowest five vertebrae, does not change the result (80% for model 2 and 84% for model 3, 99 people). sub-074 is not in that check because its muscles have not been measured over the full region.
 
-**Still open:** the other 96 have not been checked against their ribs yet, so a variation that the software labeled neatly could have been missed. Study 1 needs a rule for this, set in advance.
+**Everyone was then counted (1 January 2027).** The other 96 all have five lumbar vertebrae, so nobody else is left out. [`count_vertebrae.ipynb`](count_vertebrae.ipynb) used the rib and vertebra labels that come with the dataset to find the lowest vertebra with a rib, and Claude (Anthropic) looked at a front view of every spine. A person has not checked these pictures yet.
+
+- In 92 of the 96 the last ribs are on T12 on both sides. In sub-006 and sub-086, T12 has one small rib, on the right only. Any rib counts, so these two are kept. The other two are sub-046 and sub-092, whose mixed labels were already checked on the scan.
+- The count cannot show an L5 that is partly joined to the sacrum. That needs a look at the scans.
+
+**Rule for Study 1:** only people with exactly five lumbar vertebrae are used ([study plan](../plan/study-plan.md)). The count for each person is in [`vertebra_count.csv`](results/vertebra_count.csv).
 
 ## What was checked
 
 - One check picture per person was looked at (a slice through L3 and a side view), and the bone outlines were also checked by code for stray pieces, uneven spacing and the wrong number of vertebrae.
 - **Two mislabeled spines were fixed:** sub-046 and sub-092 have five lumbar vertebrae, but pieces of one bone had been given different names. The pieces were joined, and in sub-092 a label covering T12 and part of L1 was split where the bones meet. Both were checked on the scan, and the five vertebrae are evenly spaced.
 - **Stray specks:** in 11 of the 96, small specks labeled as bone far from the spine had stretched the region where muscle is counted, which made muscle totals 5-13% too high. These numbers are corrected, and the notebook now keeps only the main piece of each vertebra.
-- **Two people to look at again:** sub-076 has a visibly curved, worn spine. Leaving that person out does not change the result for all four muscles. In sub-098, part of the L3 spinous process is missing from the outline, which matters for the parts analysis.
+- **Two people to look at again:** sub-076 has a visibly curved, worn spine. Leaving that person out does not change the result for all four muscles. In sub-098, part of the L3 spinous process is missing from the outline, and in sub-086 the labels are partly mixed where T12 meets L1. Both matter for the parts analysis.
 
 ## Limits
 
@@ -77,13 +82,13 @@ This is a known variation: among 418 patients with whole-spine MRI, 7.7% had one
 
 ## Next
 
-1. Count the lumbar vertebrae in everyone, using the ribs and sacrum.
-2. Split each vertebra into [seven parts](../plan/vertebral-parts.md) and compare each part with each muscle.
-3. Test whether 3D shape adds anything beyond model 3. This is still exploratory. The real test is Study 1, registered first, in new people.
+1. Split each vertebra into [seven parts](../plan/vertebral-parts.md) and compare each part with each muscle.
+2. Test whether 3D shape adds anything beyond model 3. This is still exploratory. The real test is Study 1, registered first, in new people.
 
 ## Files
 
 - [`results/models.csv`](results/models.csv): every model, for everyone, women and men
 - [`results/people.csv`](results/people.csv): averages and ranges
+- [`results/vertebra_count.csv`](results/vertebra_count.csv): the number of lumbar vertebrae in each person
 - [`first_look.py`](first_look.py): the code
 - [`backbone_pilot.ipynb`](backbone_pilot.ipynb): the notebook that measured the scans
