@@ -2,7 +2,7 @@
 
 Updated 1 January 2027. **Exploratory: nothing here was registered in advance or peer reviewed.**
 
-**In short:** age, sex, height and weight already explain about 80% of the difference in trunk muscle volume between these people. Bone size and spine length add little. Vertebral shape has not been tested yet.
+**In short:** age, sex, height and weight already explain about 80% of the difference in trunk muscle volume between these people. Bone size and spine length add little. Of the parts of the vertebra, none of the eight planned main pairs passed. Lamina width, a secondary measure, goes with multifidus size and needs testing in new people. Full 3D shape has not been tested yet.
 
 ## Who was measured
 
@@ -47,6 +47,25 @@ Percent of the difference in muscle volume explained, in people the model had no
 3. **Multifidus is the least explained.** About half of the difference in its volume is left over, more than for any other muscle here.
 4. **Within one sex, more is left over.** Model 2 explains 49% in women (-2 to 70) and 65% in men (39 to 78). With 48 people in each group, these intervals are too wide to compare the sexes.
 
+## The seven parts of the vertebra
+
+Every vertebra from L1 to L5 was split into [seven parts](../plan/vertebral-parts.md) in the same 96 people. Each part was then compared with each muscle, **on top of age, sex, height, weight, total vertebral volume and L1-L5 length**. The plan was [written before any part was measured](../plan/study-plan.md).
+
+![Partial correlations of the parts with the muscles, and lamina width against multifidus volume](results/parts.png)
+
+1. **None of the eight main pairs passed.** The closest were the vertebral body with psoas (partial correlation 0.22, p = 0.04) and the superior articular processes with multifidus (0.21, p = 0.05). After correcting for eight tests, both are p = 0.3. None improved prediction in held-out people by more than about 1 point.
+2. **Lamina width goes with multifidus size.** Partial correlation 0.40 (0.20 to 0.56), p = 0.0001, or p = 0.001 after correcting for the 12 length and width tests. A lamina 1 mm wider than expected went with about 4 cm³ more multifidus (the average is 235 cm³). In held-out people, multifidus explained rose from 50% to 57%, but the interval for that gain includes zero (-2 to 21 points).
+   - It is similar in women (0.38) and men (0.39), using ranks (0.39), without three unusual spines (0.40), and after adding whole-vertebra width (0.35). It is there at L2 to L5, but not clearly at L1.
+   - One man (sub-029) has both a narrow lamina and a small multifidus for his size. Without him it is weaker but still there: 0.33 (0.13 to 0.51).
+   - [Stokes 2005](https://doi.org/10.1016/j.math.2004.08.013) also linked lamina width with multifidus, by ultrasound in other people.
+   - It was a **secondary** measure in the plan, not one of the eight main pairs, so it still has to be tested in new people.
+3. **All 140 part-by-level comparisons:** 18 had p < 0.05. Shuffling the data gives about 6 on average and 13 or fewer 95% of the time, so there may be some real signal. No single one passes after correcting for 140 tests (smallest corrected p = 0.14), so none is claimed.
+4. **Adding every part at once made prediction worse** for all four muscles. 96 people are too few for that many measures.
+
+**What a group this size can miss:** with 96 people, a partial correlation below about 0.3 would often be missed. A main pair that did not pass is not proof of no link.
+
+**How the split was checked:** in every person the seven parts add up to 97-101% of the whole vertebra. Claude (Anthropic) looked at a picture of every person, and a person has not checked them yet. In three people with mixed-up vertebra labels (sub-046, sub-086, sub-092), the levels were counted up from L5 instead. Three spines are unusual: in sub-060, L5 sits forward on the sacrum and its back part is incomplete; in sub-048, L5 may be partly joined to the sacrum; and sub-076 is curved and worn. Leaving them out does not change the result.
+
 ## Four people with a different number of lumbar vertebrae
 
 The software tries to name five lumbar vertebrae. In four people it could not do that cleanly, and it split or merged bones. Looking at the ribs and sacrum on the scans shows why:
@@ -70,7 +89,7 @@ This is a known variation: among 418 patients with whole-spine MRI, 7.7% had one
 - One check picture per person was looked at (a slice through L3 and a side view), and the bone outlines were also checked by code for stray pieces, uneven spacing and the wrong number of vertebrae.
 - **Two mislabeled spines were fixed:** sub-046 and sub-092 have five lumbar vertebrae, but pieces of one bone had been given different names. The pieces were joined, and in sub-092 a label covering T12 and part of L1 was split where the bones meet. Both were checked on the scan, and the five vertebrae are evenly spaced.
 - **Stray specks:** in 11 of the 96, small specks labeled as bone far from the spine had stretched the region where muscle is counted, which made muscle totals 5-13% too high. These numbers are corrected, and the notebook now keeps only the main piece of each vertebra.
-- **Two people to look at again:** sub-076 has a visibly curved, worn spine. Leaving that person out does not change the result for all four muscles. In sub-098, part of the L3 spinous process is missing from the outline, and in sub-086 the labels are partly mixed where T12 meets L1. Both matter for the parts analysis.
+- **Two people to look at again:** sub-076 has a visibly curved, worn spine. Leaving that person out does not change the result for all four muscles. In sub-098, part of the L3 spinous process is missing from the outline, and in sub-086 the labels are partly mixed where T12 meets L1. Both were handled in the parts analysis.
 
 ## Limits
 
@@ -78,11 +97,11 @@ This is a known variation: among 418 patients with whole-spine MRI, 7.7% had one
 - The outlines come from software. They were checked on pictures, not redrawn by hand.
 - Slices are 2 mm thick, which is coarse for the small parts of a vertebra.
 - These models assume straight-line effects. Muscle may fall faster at older ages, and this group goes up to 88.
-- This says nothing yet about vertebral **shape**.
+- This says nothing yet about full 3D **shape**.
 
 ## Next
 
-1. Split each vertebra into [seven parts](../plan/vertebral-parts.md) and compare each part with each muscle.
+1. Measure lamina width by hand on some scans, to check the software.
 2. Test whether 3D shape adds anything beyond model 3. This is still exploratory. The real test is Study 1, registered first, in new people.
 
 ## Files
@@ -90,5 +109,8 @@ This is a known variation: among 418 patients with whole-spine MRI, 7.7% had one
 - [`results/models.csv`](results/models.csv): every model, for everyone, women and men
 - [`results/people.csv`](results/people.csv): averages and ranges
 - [`results/vertebra_count.csv`](results/vertebra_count.csv): the number of lumbar vertebrae in each person
+- [`results/parts_tests.csv`](results/parts_tests.csv): all 160 tests of the parts
+- [`parts.py`](parts.py): the code for the parts
+- [`vertebral_parts.ipynb`](vertebral_parts.ipynb): the notebook that split the vertebrae
 - [`first_look.py`](first_look.py): the code
 - [`backbone_pilot.ipynb`](backbone_pilot.ipynb): the notebook that measured the scans

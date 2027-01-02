@@ -2,6 +2,8 @@
 
 Sidharth Sreedar · 29 December 2026 · written before any part was measured
 
+**Result, 1 January 2027, 96 healthy volunteers (exploratory):** none of the eight main pairs passed. Lamina width, a secondary measure, went with multifidus size. [Full result](../pilot/RESULTS.md#the-seven-parts-of-the-vertebra).
+
 Part of [Study 1](study-plan.md#study-1-pilot-in-3d). It lists every part of the lumbar vertebra that will be measured, where each one starts and stops, which muscle it is paired with, and what is already known.
 
 ## The seven parts

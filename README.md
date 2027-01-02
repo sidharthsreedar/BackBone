@@ -60,7 +60,11 @@ Vertebrae and trunk muscles from L1 to L5, measured in 3D in 96 of 100 healthy v
 | 2: height, weight added | 49% | 69% | 77% | 71% | 80% |
 | 3: bone volume, spine length added | 50% | 72% | 79% | 73% | 84% |
 
-**Bone size adds little.** Once muscle is divided by spine length, its gain falls from 4 points to 1. Multifidus is the least explained, so it has the most room left for shape. This is exploratory, the intervals are wide, and shape itself has not been tested yet. [Full findings and checks](pilot/RESULTS.md).
+**Bone size adds little.** Once muscle is divided by spine length, its gain falls from 4 points to 1. Multifidus is the least explained, so it has the most room left for shape.
+
+**Part by part:** each vertebra was also split into seven parts. None of the eight planned main pairs of a part and a muscle passed. **Lamina width**, a secondary measure, went with multifidus size beyond body and bone size (partial correlation 0.40, 95% interval 0.20 to 0.56), in women and in men. It has to be tested in new people.
+
+This is exploratory, the intervals are wide, and full 3D shape has not been tested yet. [Full findings and checks](pilot/RESULTS.md).
 
 ## The literature so far
 
@@ -98,7 +102,7 @@ Vertebrae and trunk muscles from L1 to L5, measured in 3D in 96 of 100 healthy v
 - [x] Sort out six mislabeled spines, 1 January 2027: two fixed, four have [four or six lumbar vertebrae](pilot/RESULTS.md#four-people-with-a-different-number-of-lumbar-vertebrae). 96 of 100 are used
 - [x] Count the lumbar vertebrae in everyone, 1 January 2027: [96 of 100 have five](pilot/results/vertebra_count.csv)
 - [ ] Post the measurements for each person
-- [ ] Second pass: split each vertebra into [seven parts](plan/vertebral-parts.md) and compare every part with each trunk muscle
+- [x] Second pass: split each vertebra into [seven parts](plan/vertebral-parts.md) and compare every part with each trunk muscle, 1 January 2027 ([result](pilot/RESULTS.md#the-seven-parts-of-the-vertebra))
 - [ ] First look: does vertebral shape add anything in these 100? This is exploratory, not the final test.
 - [ ] Register Study 1 on OSF, with the model and the test fixed in advance
 - [ ] **Study 1:** test the fixed model in about 400 new adults

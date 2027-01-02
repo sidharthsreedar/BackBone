@@ -17,7 +17,7 @@ New Mexico (NMDID) scans must not be used with this notebook, because their rule
 
 ## Tools
 
-Vertebrae: [TotalSegmentator](https://github.com/wasserth/TotalSegmentator). Muscles: [MuscleMap](https://github.com/MuscleMap/MuscleMap).
+Vertebrae: [TotalSegmentator](https://github.com/wasserth/TotalSegmentator). Muscles: [MuscleMap](https://github.com/MuscleMap/MuscleMap). Parts: [Spine_Subregions](https://github.com/MICN-Lab/Spine_Subregions) ([Da Mutten 2026](https://doi.org/10.1007/s10278-026-02169-7), academic use only). Its released model needs version 1 of nnU-Net, not version 2.
 
 ## Status
 
@@ -25,4 +25,5 @@ Vertebrae: [TotalSegmentator](https://github.com/wasserth/TotalSegmentator). Mus
 - 31 December 2026: all 100 people measured, none failed. [Findings](RESULTS.md).
 - 1 January 2027: six mislabeled spines looked at again (step 5b). Two fixed, and four have four or six lumbar vertebrae, so 96 are used.
 - 1 January 2027: [lumbar vertebrae counted](results/vertebra_count.csv) in everyone with [`count_vertebrae.ipynb`](count_vertebrae.ipynb). The other 96 all have five.
-- Next: split each vertebra into parts.
+- 1 January 2027: every vertebra [split into seven parts](RESULTS.md#the-seven-parts-of-the-vertebra) with [`vertebral_parts.ipynb`](vertebral_parts.ipynb), and compared with each muscle.
+- Next: full 3D shape.
